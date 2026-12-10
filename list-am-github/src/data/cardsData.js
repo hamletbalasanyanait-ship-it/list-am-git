@@ -20,7 +20,7 @@ export const carsData = [
     title: "Hyundai Elantra, 1.8 լ, բենզին, 2015 թ.",
     subtitle: "2015 թ., 110,000 կմ, գազ/բենզին"
   }
-
+,
   {
     id: 4,
     img: "https://img.list.am/r/053/102676053.webp",
@@ -28,7 +28,7 @@ export const carsData = [
     title: "Hyundai Elantra, 1.8 լ, բենզին, 2015 թ.",
     subtitle: "2015 թ., 110,000 կմ, գազ/բենզին"
   }
-
+  ,
   {
     id: 5,
     img: "https://img.list.am/r/053/102676053.webp",
