@@ -7,6 +7,7 @@ export default function Section3() {
                 <p className="text-white text-[30px]"><strong>Գնել առաքումով</strong></p>
                 <p className="bg-white/20 text-white p-[15px] rounded-[15px] text-[20px] cursor-pointer"><strong>Տեսնել բոլորը</strong> </p>
             </div>
+            <p className="text-[20px] text-white"><strong>List-ի վաճառողներից՝ առաքմամբ մինչև ձեր դուռ։</strong></p>
             
         </div>
         </div>
