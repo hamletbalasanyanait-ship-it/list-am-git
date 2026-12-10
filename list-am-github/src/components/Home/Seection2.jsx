@@ -23,7 +23,26 @@ export default function Seection2() {
                         </div>
                     </div>
 
-                    
+                    <div className="flex gap-[20px] ">
+                        <div className="bg-[url(https://sa.list.am/product-stories/4_card_1791448730_28748268.webp)] bg-center bg-no-repeat bg-cover w-[160px] h-[200px] rounded-[15px] p-[10px]">
+                            <p className=""><strong>Ձեր <br /> անվտանգու․․․</strong></p>
+                        </div>
+                        <div className="bg-[url(https://sa.list.am/product-stories/3_card_1791455135_85440393.webp)] bg-center bg-no-repeat bg-cover w-[160px] h-[200px] rounded-[15px] p-[10px]">
+                            <p className=""><strong>Նույնականա․․․</strong></p>
+                        </div>
+                        <div className="bg-[url(https://sa.list.am/product-stories/1_card_1791449249_71423150.webp)] bg-center bg-no-repeat bg-cover w-[160px] h-[200px] rounded-[15px] p-[10px]">
+                            <p className=""><strong>Գույքի <br /> ստուգում</strong></p>
+                        </div>
+                        <div className="bg-[url(https://sa.list.am/product-stories/7_card_1791558198_93605191.webp)] bg-center bg-no-repeat bg-cover w-[160px] h-[200px] rounded-[15px] p-[10px]">
+                            <p className=""><strong>Ինչպես <br /> Վաճառել List...</strong></p>
+                        </div>
+                        <div className="bg-[url(https://sa.list.am/product-stories/6_card_1791449744_20326701.webp)] bg-center bg-no-repeat bg-cover w-[160px] h-[200px] rounded-[15px] p-[10px]">
+                            <p className=""><strong>Զարգացրեք <br /> ձեր բիզնեսը </strong></p>
+                        </div>
+                        <div className="bg-[url(https://sa.list.am/product-stories/8_card_1792469784_56136129.webp)] bg-center bg-no-repeat bg-cover w-[160px] h-[200px] rounded-[15px] p-[10px]">
+                            <p className=""><strong>Գտեք <br /> աշխատանք</strong></p>
+                        </div>
+                    </div>
                 </div>
 
                 
