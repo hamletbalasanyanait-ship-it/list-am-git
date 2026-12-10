@@ -13,7 +13,29 @@ export default function Section1() {
                 </div>
 
 
-                
+                <div className="flex justify-center items-center gap-[20px] mt-[20px]" >
+                    <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
+                        <p className="text-lg">Անշարժ գույք</p>
+                        <img className="w-[140px] ml-[90px] mt-[35px] " src="https://category-assets.list.am/category-illustrations/54/home_web-a3bef04a5291b557.png" alt="" />
+                    </div>
+                    <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
+                        <p className="text-lg">Տրանսպորտ</p>
+                        <img className="w-[140px] ml-[90px] mt-[35px]" src="https://category-assets.list.am/category-illustrations/16/home_web-c153b29573c0a515.png" alt="" />
+                    </div>
+                    <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
+                        <p className="text-lg">Պահեստամասեր <br /> և  աքսեսուարներ</p>
+                        <img className="w-[140px] ml-[90px] " src="https://category-assets.list.am/category-illustrations/22/home_web-a79ca87372cc7797.png" alt="" />
+                    </div>
+                    <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
+                        <p className="text-lg">Էլեկտրոնիկա</p>
+                        <img className="w-[140px] ml-[90px] mt-[35px]" src="https://www.list.am/img/redesign/home/tiles/electronics-a.webp" alt="" />
+                    </div>
+                    <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
+                        <p className="text-lg">Աշխատանք</p>
+                        <img className="w-[140px] ml-[90px] mt-[35px]" src="https://category-assets.list.am/category-illustrations/29/home_web-cf1e188a74784805.png" alt="" />
+                    </div>
+
+                </div>
             </div>
     </div>
   )
