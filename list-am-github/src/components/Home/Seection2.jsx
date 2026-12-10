@@ -45,7 +45,7 @@ export default function Seection2() {
                     </div>
                 </div>
 
-                
+                <img src="https://upa.list.am/listcamp_35.jpg?v=1792580554" alt="" className="w-[375px] rounded-[15px]" />
             </div>
     </div>
   )
