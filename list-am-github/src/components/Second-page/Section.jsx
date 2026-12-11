@@ -17,6 +17,7 @@ export default function Section() {
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Անվճար հայտարարությունների տեղադրման լիմիտներ</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Հայտարարությունների կառավարում</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Հայտարարությունների ապակողմնորոշում</p>
+            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Հայտարարությունների մոդերացիա</p>
 
           </div>
         </div>
