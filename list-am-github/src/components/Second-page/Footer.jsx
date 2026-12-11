@@ -7,7 +7,7 @@ export default function Footer() {
                 <div className="flex gap-[15px]">
                     <p className="text-gray-700">Տեղեկանք</p>
                     <p className="text-gray-700">Հետադարձ կապ</p>
-           
+                    <p className="text-gray-700">Օգտագործման համաձայնագիր</p>
                 </div>
             </footer>
     </div>
