@@ -29,4 +29,12 @@ export const carsData = [
     title: "BMW 3 Series, 2.0 լ, 2009 թ., գազ",
     subtitle: "2009 թ., 186,500 կմ, Բենզին, 320i"
   },
+
+  {
+    id: 5,
+    img: "https://img.list.am/r/074/103883074.webp",
+    price: "$50,500",
+    title: "Mercedes-Benz GLE-Class, 2.0 լ, լիաքարշ, 2022 թ.",
+    subtitle: "2022 թ., 30,000 մղոն, Բենզին, GLE 350 4MATIC"
+  },
 ];
