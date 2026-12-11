@@ -45,7 +45,7 @@ export default function Section() {
             <p className="text-2xl font-semibold leading-8 text-gray-900">Խորհուրդներ վաճառողներին</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Ինչպես արդյունավետ վաճառել List-ում</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Ինչպես են կապվում գնորդն ու վաճառողը</p>
-
+            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Ի՞նչ անել, եթե առարկան երկար ժամանակ չի վաճառվում</p>
           </div>
 
           <div className="flex flex-col gap-4">
