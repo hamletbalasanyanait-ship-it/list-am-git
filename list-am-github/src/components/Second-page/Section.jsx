@@ -36,7 +36,8 @@ export default function Section() {
             <p className="text-2xl font-semibold leading-8 text-gray-900">Հավելյալ ծառայություններ</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Թոփ հայտարարություններ</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Տեղադրել Գլխավոր էջում</p>
-\
+            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Հայտարարությունների պիտակներ</p>
+
           </div>
 
           <div className="flex flex-col gap-4">
