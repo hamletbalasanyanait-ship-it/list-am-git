@@ -61,6 +61,7 @@ export default function Section() {
           <div className="flex flex-col gap-4">
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Իմ հայտարարությունները</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Գործընկերություններ</p>
+            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">List.am-ի Դրամապանակը</p>
 
           </div>
 
