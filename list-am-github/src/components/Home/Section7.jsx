@@ -1,7 +1,7 @@
 import Card from "./S5-Card";
 import { carsData } from "../../data/S7-cardsData";
 
-export default function Section5() {
+export default function Section7() {
   return (
     <section className="flex flex-col justify-self-center mt-[60px]">
       <h2 className="text-[24px] font-bold mb-[15px] mt-[60px]">Տուն</h2>
