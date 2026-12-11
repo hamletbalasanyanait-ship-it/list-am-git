@@ -6,6 +6,7 @@ export default function Footer() {
                 <p className="text-gray-700">© 2005-2026 List.am</p>
                 <div className="flex gap-[15px]">
                     <p className="text-gray-700">Տեղեկանք</p>
+                    <p className="text-gray-700">Հետադարձ կապ</p>
            
                 </div>
             </footer>
