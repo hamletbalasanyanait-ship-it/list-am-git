@@ -11,15 +11,7 @@ export default function Section() {
 
           <div className="flex flex-col gap-4">
             <p className="text-2xl font-semibold leading-8 text-gray-900">Աշխատանք հայտարարությունների հետ</p>
-            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Ինչպես պատասխանել հայտարարությանը</p>
-            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Նախընտրած</p>
-            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Ինչպես տեղադրել հայտարարություն</p>
-            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Անվճար հայտարարությունների տեղադրման լիմիտներ</p>
-            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Հայտարարությունների կառավարում</p>
-            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Հայտարարությունների ապակողմնորոշում</p>
-            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Հայտարարությունների մոդերացիա</p>
-            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Ինչու են հեռացվում կամ արգելափակվում հայտարարությունները</p>
-            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Ինչպես տեղեկացնել խախտման մասին</p>
+
           </div>
         </div>
 
