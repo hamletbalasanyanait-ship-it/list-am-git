@@ -74,7 +74,8 @@ export default function Section() {
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Ինչպես անվտանգ փնտրել անշարժ գույք</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">SMS և հեռախոսային խաբեբայություն</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Արտասահմանյան խաբեբաներ</p>
-
+            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Ինչպիսի քայլեր է ձեռնարկում List.am-ը օգտատերերի անվտանգության համար</p>
+\
           </div>
 
           <div>
