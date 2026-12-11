@@ -22,5 +22,12 @@ export const carsData = [
         subtitle: "Իգական, Երիտասարդ (1-ից 3 տարեկան)"
     },
 
+    {
+        id: 4,
+        img: "https://img.list.am/r/000/104781000.webp",
+        price: "80,000֏",
+        title: "Չիխուախուա Մաքրացեղ",
+        subtitle: "Արական, Քոթոթ (մինչև 1 տարեկան)"
+    },
 
 ];
