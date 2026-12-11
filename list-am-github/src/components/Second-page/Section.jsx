@@ -71,7 +71,8 @@ export default function Section() {
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Ինչպես անվտանգ վաճառել</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Ինչպես անվտանգ գնել</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Աշխատանքի անվտանգ որոնում</p>
-\
+            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Ինչպես անվտանգ փնտրել անշարժ գույք</p>
+
           </div>
 
           <div>
