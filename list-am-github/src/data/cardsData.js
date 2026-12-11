@@ -21,4 +21,12 @@ export const carsData = [
     title: "Nissan Sentra, 2.0 լ, 2020 թ.",
     subtitle: "2020 թ., 150,000 կմ, Բենզին"
   },
+
+  {
+    id: 4,
+    img: "https://img.list.am/r/149/104168149.webp",
+    price: "$7,650",
+    title: "BMW 3 Series, 2.0 լ, 2009 թ., գազ",
+    subtitle: "2009 թ., 186,500 կմ, Բենզին, 320i"
+  },
 ];
