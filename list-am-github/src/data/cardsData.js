@@ -13,4 +13,12 @@ export const carsData = [
     title: "BMW M4 կուպե, 3.0 լ, լիաքարշ, 2022 թ.",
     subtitle: "2022 թ., 28,000 կմ, Բենզին, M4 xDrive Competition"
   },
+
+  {
+    id: 3,
+    img: "https://img.list.am/r/086/101881086.webp",
+    price: "$10,400",
+    title: "Nissan Sentra, 2.0 լ, 2020 թ.",
+    subtitle: "2020 թ., 150,000 կմ, Բենզին"
+  },
 ];
