@@ -6,7 +6,7 @@ export default function Section() {
         <div className="flex flex-col gap-6">
           <div className="flex flex-col gap-4">
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Օգտագործման պայմաններ</p>
-
+            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Գաղտնիության քաղաքականություն</p>
           </div>
 
           <div className="flex flex-col gap-4">
