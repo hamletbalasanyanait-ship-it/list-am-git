@@ -15,10 +15,17 @@ export const carsData = [
     },
      {
         id: 3,
-        img: "	https://img.list.am/r/836/104648836.webp",
+        img: "https://img.list.am/r/836/104648836.webp",
         price: "650,000 ֏ ամսական",
         title: "Առևտրային տարածք Շիրակի փողոց 1-ին նրբանցքում Շենգավիթում, 45 քմ",
         subtitle: "192 քմ"
+    },
+     {
+        id: 4,
+        img: "https://img.list.am/r/871/102375871.webp",
+        price: "1,900,000 ֏ ամսական",
+        title: "Առևտրային տարածք Աբովյան փողոցում կենտրոնում, 130 քմ",
+        subtitle: "130 քմ"
     },
     
 ];
