@@ -80,6 +80,7 @@ export default function Section() {
 
           <div>
             <p className="text-2xl font-semibold leading-8 text-gray-900">Հետադարձ կապ</p>
+            
           </div>
         </div>
 
