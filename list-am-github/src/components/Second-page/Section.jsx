@@ -63,7 +63,7 @@ export default function Section() {
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Գործընկերություններ</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">List.am-ի Դրամապանակը</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Կարգավորումներ</p>
-
+            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Հաշվի կառավարում</p>
           </div>
 
           <div className="flex flex-col gap-4">
