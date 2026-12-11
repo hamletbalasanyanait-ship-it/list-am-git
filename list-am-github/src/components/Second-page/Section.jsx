@@ -52,7 +52,8 @@ export default function Section() {
             <p className="text-2xl font-semibold leading-8 text-gray-900">Վճարումներ</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Վճարում վճարային տերմինալների միջոցով</p>
             <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Վճարում բանկային քարտով</p>
-\
+            <p className="text-lg leading-7 text-gray-900 hover:text-blue-600 cursor-pointer">Այլ վճարման մեթոդներ</p>
+
           </div>
         </div>
 
