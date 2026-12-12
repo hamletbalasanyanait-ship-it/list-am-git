@@ -29,9 +29,9 @@ export const carsData = [
     },
     {
         id: 5,
-        img: "https://img.list.am/r/458/98763458.webp",
+        img: "https://img.list.am/r/461/98763461.webp",
         price: "850֏",
-        title: "1m~50m Cable UTP FTP Cat5e Patch Cord Интернет кабель ցանցային մալուխ коннектор rj45 cable LAN CABEL",
+        title: "1m~50m Cable UTP FTP Cat5e Patch Cord Интернет кабель ...",
         
     },
     
