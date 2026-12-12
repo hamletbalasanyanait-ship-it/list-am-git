@@ -1,7 +1,7 @@
 export default function Card({ img, price, title, subtitle }) {
   return (
     <div>
-      <div className="flex flex-col mt-[30px] gap-[1px] p-[15px] w-[250px] border border-gray-200 rounded-[12px]">
+      <div className="flex flex-col mt-[5px] gap-[1px] p-[15px] w-[250px] border border-gray-200 rounded-[12px]">
         <img className="rounded-[15px]" src={img} alt={title} />
         <p className="text-[24px]">
           <strong>{price}</strong>
