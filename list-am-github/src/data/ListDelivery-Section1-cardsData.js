@@ -13,4 +13,11 @@ export const carsData = [
         title:"Շարժիչի յուղ 10W-40",
         subtitle:"Գնել Հիմա"
     },
+    {   
+        id : 3,
+        img:"https://www.list.am/img/redesign/delivery-home/guide-iphone.png",
+        price:"749 000 ֏",
+        title:"iPhone 18 Pro Max, 256 ԳԲ, նոր",
+        subtitle:"Գնել Հիմա"
+    },
 ]
