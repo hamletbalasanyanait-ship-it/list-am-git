@@ -13,7 +13,10 @@ export default function Header() {
                     >
                         Նույնականացում
                     </p>
+                    <Link to="/delivery">
+                    
                     <p className="text-white text-[18px] text-center cursor-pointer">List Առաքում</p>
+                    </Link>
                     <p className="text-white text-[18px] text-center cursor-pointer">List Գովազդ </p>
                 </div>
 
