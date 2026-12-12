@@ -13,4 +13,11 @@ export const carsData = [
         title: "Կացին VIKING կաշվե պատյանով / Топор Викинг / Viking Axe",
         
     },
+    {
+        id: 3,
+        img: "https://img.list.am/r/107/84468107.webp",
+        price: "3,250֏",
+        title: "Horeca ոլորտ մատուցողի գոգնոց համազգեստներ",
+        
+    },
 ]
