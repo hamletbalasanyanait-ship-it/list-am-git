@@ -15,9 +15,17 @@ export const carsData = [
     },
     {
         id: 3,
-        img: "https://img.list.am/r/107/84468107.webp",
-        price: "3,250֏",
+        img: "https://img.list.am/r/485/104676485.webp",
+        price: "3,000֏",
         title: "Horeca ոլորտ մատուցողի գոգնոց համազգեստներ",
         
     },
+    {
+        id: 4,
+        img: "https://img.list.am/r/107/84468107.webp",
+        price: "3,250֏",
+        title: "Չորացրած հավի մսային չիպսեր 0.5 կգ",
+        
+    },
+    
 ]
