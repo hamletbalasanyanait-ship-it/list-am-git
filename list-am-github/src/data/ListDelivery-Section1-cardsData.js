@@ -6,5 +6,11 @@ export const carsData = [
         title:"Փափուկ արջուկ",
         subtitle:"Գնել Հիմա"
     },
-    
+    {   
+        id : 2,
+        img:"https://www.list.am/img/redesign/delivery-home/guide-oil.png",
+        price:"18 900 ֏",
+        title:"Շարժիչի յուղ 10W-40",
+        subtitle:"Գնել Հիմա"
+    },
 ]
