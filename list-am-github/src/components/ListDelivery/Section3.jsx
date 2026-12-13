@@ -13,6 +13,8 @@ export default function Section3() {
                  <p className="font-bold text-[30px] ml-[10px]">3 Հետևեք պատվերին</p>
                  <p className="font-bold text-[30px] ml-[10px]">4 Ստուգեք դռան մոտ</p>
             </div>
+
+            <div className="flex flex-col gap-[15px]"></div>
         </div>
     </div>
   )
