@@ -2,7 +2,7 @@
 export default function Section3() {
   return (
     <div>
-        <div className="flex justify-center gap-[30px] mt-[200px]">
+        <div className="flex justify-center gap-[300px] mt-[200px] items-center">
             <div className="flex flex-col w-[820px] gap-[30px]">
                 <p className="font-bold text-8xl mb-[40px]">Ինչպես <br /> գնել առաքումով</p>
                 <div className="bg-purple-600 text-white text-[24px] p-[17px] rounded-[12px] w-[700px]">
@@ -14,7 +14,9 @@ export default function Section3() {
                  <p className="font-bold text-[30px] ml-[10px]">4 Ստուգեք դռան մոտ</p>
             </div>
 
-            <div className="flex flex-col gap-[15px]"></div>
+            <div className="flex flex-col gap-[15px] p-[15px] rounded-[12px]">
+                <img className="w-[300px]" src="https://www.list.am/img/redesign/delivery-home/guide-sneaker.webp" alt="" />
+            </div>
         </div>
     </div>
   )
