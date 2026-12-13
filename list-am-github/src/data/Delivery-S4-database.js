@@ -13,6 +13,13 @@ export const deliveryS4 = {
       without: "Պայմանավորվում եք հանդիպման ժամի ու վայրի մասին և գնում ապրանքը վերցնելու",
       with: "Առաքիչը պատվերը հասցնում է ձեր նշած հասցեով",
     },
+    {
+      id: 2,
+      icon: "https://www.list.am/img/redesign/delivery-home/cmp-payment.webp",
+      title: "Վճարում",
+      without: "Կանխիկ՝ հանդիպման ժամանակ",
+      with: "Վճարում եք ապահով՝ List-ում",
+    },
     
   ],
 };
