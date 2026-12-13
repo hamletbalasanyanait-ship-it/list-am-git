@@ -16,7 +16,10 @@ export default function Section3() {
 
             <div className="flex flex-col gap-[15px] p-[30px] rounded-[12px] border border-gray-300 items-center">
                 <img className="w-[300px]" src="https://www.list.am/img/redesign/delivery-home/guide-sneaker.webp" alt="" />
-                <p className="font-bold text-[20px]">24 900 ֏</p>
+                <div className="flex flex-col gap-[15px]">
+                    <p className="font-bold text-[24px]">24 900 ֏</p>
+                    <p className="text-[20px] text-gray-500">Սպորտային կոշիկներ, 41 չափս, նոր</p>
+                </div>
             </div>
         </div>
     </div>
