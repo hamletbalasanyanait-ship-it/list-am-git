@@ -1,6 +1,9 @@
-
 export default function Section5() {
   return (
-    <div>Section5</div>
+    <div>
+        <div className="flex justify-center gap-[40px]">
+            
+        </div>
+    </div>
   )
 }
