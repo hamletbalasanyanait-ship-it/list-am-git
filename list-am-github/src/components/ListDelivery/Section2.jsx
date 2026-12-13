@@ -6,7 +6,7 @@ export default function Section2() {
             <p className="text-[60px] text-white fond-bold">Նախ ստուգեք, հետո ընդունեք</p>
             <p className="text-white text-center">Բացեք ծանրոցը, մինչ առաքիչը սպասում է։ Ընդունեք <br /> պատվերը կամ վերադարձրեք այն առաքիչին։ Ձեր գումարը <br /> մնում է List-ում, մինչև ընդունեք պատվերը։</p>
              <Card />
-           
+            <p className="text-purple-700 text-[20px] mt-[250px]">Կարդալ վերադարձի քաղաքականությունը</p>
         </div>
     </div>
   )
