@@ -1,0 +1,18 @@
+export const deliveryS4 = {
+  title: "Ինչո՞ւ ընտրել List Առաքումը",
+  withoutTitle: "Առանց List Առաքման",
+  withTitle: "List Առաքումով",
+  noIcon: "https://www.list.am/img/redesign/icons/close-dark.svg",
+  yesIcon: "https://www.list.am/img/redesign/icons/check-white.svg",
+  button: "Ստանալ առաքումով ապրանքները",
+  rows: [
+    {
+      id: 1,
+      icon: "https://www.list.am/img/redesign/delivery-home/cmp-delivery.webp",
+      title: "Ապրանքի ստացում",
+      without: "Պայմանավորվում եք հանդիպման ժամի ու վայրի մասին և գնում ապրանքը վերցնելու",
+      with: "Առաքիչը պատվերը հասցնում է ձեր նշած հասցեով",
+    },
+    
+  ],
+};
