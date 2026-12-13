@@ -14,8 +14,9 @@ export default function Section3() {
                  <p className="font-bold text-[30px] ml-[10px]">4 Ստուգեք դռան մոտ</p>
             </div>
 
-            <div className="flex flex-col gap-[15px] p-[15px] rounded-[12px]">
+            <div className="flex flex-col gap-[15px] p-[30px] rounded-[12px] border border-gray-300 items-center">
                 <img className="w-[300px]" src="https://www.list.am/img/redesign/delivery-home/guide-sneaker.webp" alt="" />
+                <p className="font-bold text-[20px]">24 900 ֏</p>
             </div>
         </div>
     </div>
