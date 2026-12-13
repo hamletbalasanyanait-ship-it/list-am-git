@@ -8,7 +8,7 @@ export default function Section6() {
                 <p className="text-gray-500 text-[20px]" >Բացեք խանութ։ Վաճառեք առաքումով Երևանի տարածքում։</p>
             </div>
             <img className="w-[500px]" src="https://www.list.am/img/redesign/delivery-home/banner-seller.webp?v=1791454968" alt="" />
-
+            <p  className="bg-gray-300 p-[10px] rounded-[25px] flex gap-[10px] text-[20px]">Դառնալ վաճառող<img src="https://www.list.am/img/redesign/icons/job-banner-chevron.svg" alt="" /></p>
         </div>
     </div>
   )
