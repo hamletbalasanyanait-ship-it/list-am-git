@@ -34,6 +34,12 @@ export const deliveryS4 = {
       without: "Զանգեր և հաղորդագրություններ",
       with: "Պատվերի ընթացքն ու պատմությունը՝ «Իմ պատվերներում»",
     },
-    
+    {
+      id: 5,
+      icon: "https://www.list.am/img/redesign/delivery-home/cmp-returns.webp",
+      title: "Եթե ինչ-որ բան այն չէ",
+      without: "Վերադարձի հարցը լուծում եք վաճառողի հետ",
+      with: "Վերադարձի հստակ պայմաններ և List-ի աջակցություն",
+    },
   ],
 };
