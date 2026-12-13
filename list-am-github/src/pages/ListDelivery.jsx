@@ -5,6 +5,7 @@ import Section3 from "../components/ListDelivery/Section3";
 import Section4 from "../components/ListDelivery/Section4";
 import Section5 from "../components/ListDelivery/Section5";
 import Section6 from "../components/ListDelivery/Section6";
+import Section7 from "../components/ListDelivery/Section7";
 export default function ListDelivery() {
   return <div>
     <Header />
@@ -14,5 +15,6 @@ export default function ListDelivery() {
     <Section4 />
     <Section5 />
     <Section6 />
+    <Section7 />
   </div>;
 }
