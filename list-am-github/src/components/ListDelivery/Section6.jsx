@@ -7,6 +7,7 @@ export default function Section6() {
                 <p className="font-bold text-[36px]">Ձեր հաջորդ գնորդն արդեն այստեղ է</p>
                 <p className="text-gray-500 text-[20px]" >Բացեք խանութ։ Վաճառեք առաքումով Երևանի տարածքում։</p>
             </div>
+            <img className="w-[500px]" src="https://www.list.am/img/redesign/delivery-home/banner-seller.webp?v=1791454968" alt="" />
 
         </div>
     </div>
