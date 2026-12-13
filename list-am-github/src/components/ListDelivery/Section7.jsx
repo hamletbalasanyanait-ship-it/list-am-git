@@ -9,7 +9,9 @@ export default function Section7() {
                         <p className="text-white text-[16px]">Գնեք առաքումով, հետևեք պատվերներին և ստացեք առաքիչի <br /> հաղորդագրությունները՝ ամենը List հավելվածում։</p>
                     </div>
                 </div>
-
+                <div className="flex items-center gap-[20px]">
+                    <img className="w-[128px]" src="https://www.list.am/img/app-store-badge.png" alt="" />
+                    </div>
             </div>
         </div>
     )
