@@ -3,10 +3,10 @@ import { carsData } from "../../data/ListDelivery-Section2-cardsData.js";
 
 export default function Section1() {
   return (
-    <section className="flex flex-col justify-self-center mt-[0px] ">
+    <section className="flex justify-self-center mt-[0px] ">
       
 
-      <div className=" ">
+      <div className="flex gap-[30px]">
         {carsData.map((item) => (
           <Card 
             key={item.id}
