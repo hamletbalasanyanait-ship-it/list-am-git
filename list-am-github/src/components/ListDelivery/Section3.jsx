@@ -3,13 +3,15 @@ export default function Section3() {
   return (
     <div>
         <div className="flex justify-center gap-[30px] mt-[200px]">
-            <div className="flex flex-col w-[820px] gap-[20px]">
+            <div className="flex flex-col w-[820px] gap-[30px]">
                 <p className="font-bold text-8xl mb-[40px]">Ինչպես <br /> գնել առաքումով</p>
                 <div className="bg-purple-600 text-white text-[24px] p-[17px] rounded-[12px] w-[700px]">
                 <p className=" text-white text-[24px]  "><span className="text-yellow-500 font-bold mr-[10px]">1</span><strong>Գտեք ապրանքը</strong></p>
                 <p className="text-gray-300 text-[18px] ml-[30px]">Եթե հայտարարության մեջ տեսնում եք «Գնել հիմա» կամ «Ավելացնել  զամբյուղ» կոճակը, ապրանքը կարող եք պատվիրել առաքմամբ։ </p>
                 </div>
-               
+                 <p className="font-bold text-[30px] ml-[10px]">2 Ձևակերպեք պատվերը</p>
+                 <p className="font-bold text-[30px] ml-[10px]">3 Հետևեք պատվերին</p>
+                 <p className="font-bold text-[30px] ml-[10px]">4 Ստուգեք դռան մոտ</p>
             </div>
         </div>
     </div>
