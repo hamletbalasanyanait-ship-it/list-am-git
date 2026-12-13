@@ -1,11 +1,28 @@
 export default function Section5() {
   return (
-    <div>
-        <div className="flex justify-center gap-[40px]">
-            <div className="flex flex-col gap-[20px] bg-gray-200 p-[25px] rounded-[30px] w-[700px]">
-                <p className="font-bold text-[46px]">Հավանեցի՞ք։ Ավելացրեք  զամբյուղ</p>
-            </div>
+    <div className="flex justify-center py-[60px]">
+      <div className="flex gap-[90px]">
+        <div className="flex w-[653px] flex-col rounded-[30px] bg-gradient-to-b from-[#e8eaf4] to-[#f6f6f8] p-[36px]">
+          <p className="text-[48px] font-bold leading-[56px]">
+            Հավանեցի՞ք։ Ավելացրեք զամբյուղ
+          </p>
+          <p className="mt-[20px] text-[20px] leading-[32px] text-gray-500">
+            Պահեք ապրանքները զամբյուղում և ընտրեք, թե ինչ պատվիրել։ Ապրանքները
+            խմբավորված են վաճառողներով, ամեն վաճառողի համար՝ առանձին ձևակերպում։
+          </p>
+          <img
+            className="mt-auto w-full object-contain"
+            src="https://www.list.am/img/redesign/delivery-home/guide-cart-box.webp"
+            alt=""
+          />
         </div>
+
+        <div className="flex w-[832px] flex-col gap-[40px]">
+          <p className="text-[48px] font-bold leading-[56px]">Հարցեր գնման մասին</p>
+
+         
+        </div>
+      </div>
     </div>
-  )
+  );
 }
