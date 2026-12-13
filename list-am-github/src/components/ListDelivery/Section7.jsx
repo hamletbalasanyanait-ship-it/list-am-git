@@ -12,7 +12,8 @@ export default function Section7() {
                 <div className="flex items-center gap-[20px]">
                     <img className="w-[128px]" src="https://www.list.am/img/app-store-badge.png" alt="" />
                     <img className="w-[128px]" src="https://www.list.am/img/google-play-badge.png" alt="" />
-                    </div>
+                    <img className="w-[128px]" src="https://www.list.am/img/redesign/delivery-home/guide-app-download-qr.svg" alt="" />
+                </div>
             </div>
         </div>
     )
