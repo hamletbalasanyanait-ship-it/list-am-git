@@ -27,6 +27,13 @@ export const deliveryS4 = {
       without: "Որոշել տեղում՝ առանց երաշխիքի",
       with: "Ստուգել դրան մոտ, ընդունել կամ մերժել",
     },
+    {
+      id: 4,
+      icon: "https://www.list.am/img/redesign/delivery-home/cmp-records.webp",
+      title: "Պատմություն",
+      without: "Զանգեր և հաղորդագրություններ",
+      with: "Պատվերի ընթացքն ու պատմությունը՝ «Իմ պատվերներում»",
+    },
     
   ],
 };
