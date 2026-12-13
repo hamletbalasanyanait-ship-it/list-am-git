@@ -57,6 +57,15 @@ export default function Section5() {
               </div>
             </div>
 
+            <div className="group flex h-[91px] cursor-pointer items-center justify-between border-t border-gray-200">
+              <p className="text-[22px] font-medium group-hover:text-purple-600">
+                Իսկ եթե ապրանքն այն չէ, ինչ պատվիրել եմ
+              </p>
+              <div className="flex h-[44px] w-[44px] shrink-0 items-center justify-center rounded-full bg-purple-100 text-[28px] text-purple-600 group-hover:bg-purple-600 group-hover:text-white">
+                +
+              </div>
+            </div>
+
           </div>
         </div>
       </div>
