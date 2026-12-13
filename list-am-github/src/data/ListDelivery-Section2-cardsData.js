@@ -5,5 +5,10 @@ export const carsData = [
         title:"Առաքման պահին կանխիկ պետք չէ",
         subtitle:"Վճարեք ապահով՝ պատվերը ձևակերպելիս։ Առաքիչին վճարելու կարիք չկա։"
     },
-    
-]
+    {   
+        id : 2,
+        img:"https://www.list.am/img/redesign/delivery-home/guide-proof-box.webp",
+        title:"Որոշում եք դռան մոտ",
+        subtitle:"Բացեք ծանրոցը, քանի դեռ առաքիչը սպասում է։ Ընդունեք կամ հրաժարվեք։"
+    },
+]   
