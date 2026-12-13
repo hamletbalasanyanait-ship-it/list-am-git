@@ -20,6 +20,13 @@ export const deliveryS4 = {
       without: "Կանխիկ՝ հանդիպման ժամանակ",
       with: "Վճարում եք ապահով՝ List-ում",
     },
+    {
+      id: 3,
+      icon: "https://www.list.am/img/redesign/delivery-home/cmp-checking.webp",
+      title: "Ստուգում",
+      without: "Որոշել տեղում՝ առանց երաշխիքի",
+      with: "Ստուգել դրան մոտ, ընդունել կամ մերժել",
+    },
     
   ],
 };
