@@ -5,6 +5,7 @@ export default function Card({ img, price, title }) {
         <img className="rounded-[15px] " src={img} alt={title} />
         <p className="text-[24px] text-white">
           <strong>{price}</strong>
+          
         </p>
         <p className="text-[20px] text-white">{title}</p>
         
