@@ -27,5 +27,11 @@ export const Cards = [
     text: "Առաքիչը կվերցնի ծանրոցը ձեր հասցեից և կհասցնի գնորդին։ Կարիք չկա որևէ տեղ գնալու կամ գնորդի հետ հանդիպելու։",
     image: "https://www.list.am/img/redesign/delivery-home/guide-sell-courier.webp",
   },
-  
+  {
+    id: 5,
+    number: "05",
+    title: "Ստացեք գումարը",
+    text: "Հետևեք պատվերի ընթացքին մինչև այն հասնի գնորդին։ Առաքումից հետո գումարը կփոխանցվի ձեր բանկային հաշվին՝ ծառայության պայմանների համաձայն։",
+    image: "https://www.list.am/img/redesign/delivery-home/guide-sell-payout.webp",
+  },
 ];
