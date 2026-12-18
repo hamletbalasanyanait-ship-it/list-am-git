@@ -6,7 +6,6 @@ export default function Section5() {
         <p className="text-white text-[60px] font-bold">Պատրա՞ստ եք հաջորդ վաճառքին</p>
         <p className="text-white text-[24px]">Դիմումը մի քանի րոպե է տևում։</p>
         <button className="bg-[#7338da] text-white p-[25px] rounded-[12px]">Սկսել վաճառել</button>
-        
         </div>
     </div>
   )
