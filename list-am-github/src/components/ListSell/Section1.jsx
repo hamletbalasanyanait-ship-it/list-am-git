@@ -1,6 +1,11 @@
 
 export default function Section1() {
   return (
-    <div>Section1</div>
+    <div>
+        <div className="flex items-center flex-col gap-[30px] bg-[url(https://www.list.am/img/redesign/delivery-home/panel-bg-trust.webp)] bg-no-repeat bg-cover p-[60px] flex-col w-[1520px] justify-self-center mt-[60px] rounded-[15px] ">
+            <p className="text-8xl text-white font-bold flex flex-col text-center mt-[50px]">Ձեր հաջորդ գնորդն <span className="text-[#7338da]">արդեն այստեղ է։</span></p>
+            
+        </div>
+    </div>
   )
 }
