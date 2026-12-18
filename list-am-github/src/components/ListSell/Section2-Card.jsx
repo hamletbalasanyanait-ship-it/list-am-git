@@ -20,5 +20,12 @@ export const Cards = [
     text: "Նոր պատվերի մասին ծանուցում կստանաք ձեր List-ի հաշվում և էլ. փոստով։ Հաստատեք պատվերն ու փաթեթավորեք ապրանքը․ առաքման ժամը նշված է պատվերի մանրամասներում։",
     image: "https://www.list.am/img/redesign/delivery-home/guide-sell-pack.webp",
   },
+  {
+    id: 4,
+    number: "04",
+    title: "Պատվերը հանձնեք առաքիչին",
+    text: "Առաքիչը կվերցնի ծանրոցը ձեր հասցեից և կհասցնի գնորդին։ Կարիք չկա որևէ տեղ գնալու կամ գնորդի հետ հանդիպելու։",
+    image: "https://www.list.am/img/redesign/delivery-home/guide-sell-courier.webp",
+  },
   
 ];
