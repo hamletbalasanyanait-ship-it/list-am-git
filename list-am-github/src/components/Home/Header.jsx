@@ -33,6 +33,7 @@ export default function Header() {
             <div className="w-full h-30 flex items-center justify-around">
                 <img className=" w-[150px] cursor-pointer" src="https://www.list.am/img/redesign/logo.svg" alt="" />
                 <div className="flex items-center gap-[30px]">
+                    <i className="" class="fa-solid fa-heart text-red-600 text-[30px] ">0</i>
                     <img src="https://www.list.am/img/redesign/icons/header/cart.svg" alt="" />
                     <p className="text-lg text-blue-500 border border-blue-500 rounded-full p-[12px] w-[100px] text-center cursor-pointer">Մուտք</p>
                     <p className="text-lg bg-blue-500 text-white p-[13px] rounded-full cursor-pointer">Տեղադրել հայտարարություն</p>
