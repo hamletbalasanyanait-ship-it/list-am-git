@@ -43,11 +43,13 @@ const count = useLikeStore((state) => state.likedItems.length);
       </header>
 
       <div className="w-full h-30 flex items-center justify-around">
-        <img
+        <Link to="/">
+          <img
           className="w-[150px] cursor-pointer"
           src="https://www.list.am/img/redesign/logo.svg"
           alt=""
         />
+        </Link>
         <div className="flex items-center gap-[30px]">
           <div className="relative">
             <Link to="/liked" className="relative">

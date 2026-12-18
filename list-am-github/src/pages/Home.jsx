@@ -8,8 +8,7 @@ import Section6 from "../components/Home/Section6"
 import Section7 from "../components/Home/Section7"
 import Section8 from "../components/Home/Section8"
 import Footer from "../components/Home/Footer"
-export default function 
-() {
+export default function  () {
   return (
     <div>
         <Header />
