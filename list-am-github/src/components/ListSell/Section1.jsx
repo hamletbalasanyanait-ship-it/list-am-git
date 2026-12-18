@@ -8,6 +8,7 @@ export default function Section1() {
             <button className="bg-[#7338da] p-[20px] rounded-[12px] text-white text-[20px] font-bold">Սկսել վաճառել</button>
             <div className="flex gap-[50px] justify-center items-center mt-[50px]">
                 <img className="w-[300px]" src="https://www.list.am/img/redesign/delivery-home/hero-sell-order-am.webp" alt="" />
+                <img className="w-[80px]" src="https://www.list.am/img/redesign/delivery-home/hero-sell-arrow.webp" alt="" />
 
             </div>
         </div>
