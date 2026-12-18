@@ -1,9 +1,7 @@
 import { Link } from "react-router-dom";
-import { useLikes } from "./LikeContext";
-
+import { useLikeStore } from "../../store";
 export default function Header() {
-  const { count } = useLikes();
-
+const count = useLikeStore((state) => state.likedItems.length);
   return (
     <div>
       <header className="w-full h-17 bg-black flex justify-around items-center">
@@ -52,12 +50,14 @@ export default function Header() {
         />
         <div className="flex items-center gap-[30px]">
           <div className="relative">
-            <i className="fa-solid fa-heart text-red-600 text-[30px]"></i>
-            {count > 0 && (
-              <span className="absolute -top-2 -right-4 bg-red-600 text-white text-[12px] rounded-full px-[6px]">
-                +{count}
-              </span>
-            )}
+            <Link to="/liked" className="relative">
+              <i className="fa-solid fa-heart text-red-600 text-[30px]"></i>
+              {count > 0 && (
+                <span className="absolute -top-2 -right-4 bg-red-600 text-white text-[12px] rounded-full px-[6px]">
+                  +{count}
+                </span>
+              )}
+            </Link>
           </div>
           <img
             src="https://www.list.am/img/redesign/icons/header/cart.svg"
