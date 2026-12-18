@@ -1,7 +1,14 @@
 import { useState } from "react";
+import { useLikes } from "./LikeContext";
 
 export default function Card({ img, price, title, subtitle }) {
   const [liked, setLiked] = useState(false);
+  const { setCount } = useLikes();
+
+  const toggleLike = () => {
+    setCount((c) => (liked ? c - 1 : c + 1));
+    setLiked(!liked);
+  };
 
   return (
     <div>
@@ -10,7 +17,7 @@ export default function Card({ img, price, title, subtitle }) {
         <p className="flex text-[24px] gap-[140px] items-center">
           <strong>{price}</strong>
           <i
-            onClick={() => setLiked(!liked)}
+            onClick={toggleLike}
             className={`fa-solid fa-heart cursor-pointer ${
               liked ? "text-red-500" : "text-gray-400"
             }`}
