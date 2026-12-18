@@ -6,7 +6,10 @@ export default function Header() {
         <div>
             <header className="w-full h-17 bg-black flex justify-around items-center">
                 <div className="flex gap-[30px] items-center">
+                    <Link to ="/sell">
                     <p className="text-white bg-gray-600 text-[18px] text-center p-[7px] rounded-full cursor-pointer">Ստեղծել Ձեր խանութը</p>
+                    
+                    </Link>
                     <p
 
                         className="text-white text-[18px] text-center cursor-pointer"
