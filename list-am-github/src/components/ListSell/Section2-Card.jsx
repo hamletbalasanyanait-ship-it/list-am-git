@@ -13,5 +13,12 @@ export const Cards = [
     text: "Հաստատումից հետո միացրեք առաքումը համապատասխան բաժիններում տեղադրված ձեր հայտարարությունների համար։ Ժամանակին թարմացրեք գներն ու առկայությունը։",
     image: "https://www.list.am/img/redesign/delivery-home/guide-sell-listing.webp",
   },
+  {
+    id: 3,
+    number: "03",
+    title: "Պատրաստեք պատվերն առաքման համար",
+    text: "Նոր պատվերի մասին ծանուցում կստանաք ձեր List-ի հաշվում և էլ. փոստով։ Հաստատեք պատվերն ու փաթեթավորեք ապրանքը․ առաքման ժամը նշված է պատվերի մանրամասներում։",
+    image: "https://www.list.am/img/redesign/delivery-home/guide-sell-pack.webp",
+  },
   
 ];
