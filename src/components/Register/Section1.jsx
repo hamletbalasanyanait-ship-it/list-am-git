@@ -5,6 +5,7 @@ export default function Section1() {
          <div className="flex flex-col gap-[40px] justify-center items-center">
                 <div className="flex flex-col gap-[15px] justify-center items-center">
                     <p className="text-[24px]">List.am Մուտք</p>
+                    <input type="text" placeholder="Հեռախոս կամ էլ․փոստ" className="p-[15px] rounded-[10px] w-[450px] border border-gray-200" />
 
                 </div>
 
