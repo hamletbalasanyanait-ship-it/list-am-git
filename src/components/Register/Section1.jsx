@@ -22,6 +22,7 @@ export default function Section1() {
             <img className="w-[50px]" src="https://www.list.am/img/social-login/vk.svg" alt="" />
             <img className="w-[50px]" src="https://www.list.am/img/social-login/yandex.svg" alt="" />
           </div>
+          <p className="text-[20px] text-cneter">Դեռ գրանցված չե՞ք</p>
           
         </div>
       </div>
