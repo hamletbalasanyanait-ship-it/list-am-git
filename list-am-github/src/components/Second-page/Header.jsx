@@ -16,7 +16,7 @@ export default function Header() {
                     
                         className="text-white text-[18px] text-center cursor-pointer"
                     >
-                        Նույնականացում
+                        Նույնականացումեր
                     </p>
                     <Link to="/delivery">
                     
