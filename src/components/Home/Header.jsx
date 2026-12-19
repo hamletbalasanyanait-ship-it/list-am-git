@@ -11,9 +11,11 @@ const count = useLikeStore((state) => state.likedItems.length);
               Ստեղծել Ձեր խանութը
             </p>
           </Link>
-          <p className="text-white text-[18px] text-center cursor-pointer">
+          <Link to="/register">
+            <p className="text-white text-[18px] text-center cursor-pointer">
             Նույնականացում
-          </p>
+            </p>
+          </Link>
           <Link to="/delivery">
             <p className="text-white text-[18px] text-center cursor-pointer">
               List Առաքում

@@ -3,6 +3,7 @@ import Home from "./pages/Home";
 import SecondPage from "./pages/Second-page";
 import ListDelivery from "./pages/ListDelivery"
 import Liked from "./pages/Liked";
+import Register from "./pages/Register";
 
 
 import LIstSell from "./pages/LIstSell";
@@ -15,6 +16,7 @@ export default function App() {
       <Route path="/delivery" element={<ListDelivery />} />
       <Route path="/sell" element={<LIstSell />} />
       <Route path="/liked" element={<Liked />} />
+      <Route path="/register" element={<Register />} />
     </Routes>
   );
 }
