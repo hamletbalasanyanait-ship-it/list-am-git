@@ -23,7 +23,8 @@ export default function Section1() {
             <img className="w-[50px]" src="https://www.list.am/img/social-login/yandex.svg" alt="" />
           </div>
           <p className="text-[20px] text-cneter">Դեռ գրանցված չե՞ք</p>
-          
+          <button className="bg-cyan-100 text-blue-500 w-[450px] p-[15px] rounded-[10px] text-[20px]">Գրանցում</button>
+
         </div>
       </div>
     </div>
