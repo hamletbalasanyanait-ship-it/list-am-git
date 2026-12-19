@@ -1,0 +1,42 @@
+
+export default function Section1() {
+  return (
+    <div>
+        <div className="flex justify-center flex-col items-center">
+                <div className="flex gap-[30px] justify-center items-center w-full ">
+                    <p className="text-center text-blue-600 text-[20px] p-[20px] bg-blue-100 rounded-[15px]">Բաժիններ</p>
+                    <div className=" flex gap-[30px] bg-gray-100 p-[20px] rounded-[15px] " >
+                        <img src="https://www.list.am/img/redesign/icons/header/search-20-muted.svg" alt="" />
+                        <input className="text-gray-700 text-lg text-start w-[1000px]" type="text" placeholder="Որոնում" />
+                        <img className="w-[30px] cursor-pointer" src="https://www.list.am/img/redesign/icons/image-search.svg" alt="" />
+                    </div>
+                </div>
+
+
+                <div className="flex justify-center items-center gap-[20px] mt-[20px]" >
+                    <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
+                        <p className="text-lg">Անշարժ գույք</p>
+                        <img className="w-[140px] ml-[90px] mt-[35px] " src="https://category-assets.list.am/category-illustrations/54/home_web-a3bef04a5291b557.png" alt="" />
+                    </div>
+                    <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
+                        <p className="text-lg">Տրանսպորտ</p>
+                        <img className="w-[140px] ml-[90px] mt-[35px]" src="https://category-assets.list.am/category-illustrations/16/home_web-c153b29573c0a515.png" alt="" />
+                    </div>
+                    <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
+                        <p className="text-lg">Պահեստամասեր <br /> և  աքսեսուարներ</p>
+                        <img className="w-[140px] ml-[90px] " src="https://category-assets.list.am/category-illustrations/22/home_web-a79ca87372cc7797.png" alt="" />
+                    </div>
+                    <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
+                        <p className="text-lg">Էլեկտրոնիկա</p>
+                        <img className="w-[140px] ml-[90px] mt-[35px]" src="https://www.list.am/img/redesign/home/tiles/electronics-a.webp" alt="" />
+                    </div>
+                    <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
+                        <p className="text-lg">Աշխատանք</p>
+                        <img className="w-[140px] ml-[90px] mt-[35px]" src="https://category-assets.list.am/category-illustrations/29/home_web-cf1e188a74784805.png" alt="" />
+                    </div>
+
+                </div>
+            </div>
+    </div>
+  )
+}
