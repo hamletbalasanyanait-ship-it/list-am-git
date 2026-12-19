@@ -2,21 +2,22 @@
 export default function Section1() {
   return (
     <div>
-         <div className="flex flex-col gap-[40px] justify-center items-center">
-                <div className="flex flex-col gap-[15px] justify-center items-center">
-                    <p className="text-[24px]">List.am Մուտք</p>
-                    <input type="text" placeholder="Հեռախոս կամ էլ․փոստ" className="p-[15px] rounded-[10px] w-[450px] border border-gray-200" />
-                    <input type="text" placeholder="Գաղտնաբառ" className="p-[15px] rounded-[10px] w-[450px] border border-gray-200" />
-                    <button className="bg-blue-600 text-white p-[15px] rounded-[10px] w-[450px] text-center">Մուտք</button>
-                </div>
+      <div className="flex flex-col gap-[40px] justify-center items-center">
+        <div className="flex flex-col gap-[15px] justify-center items-center">
+          <p className="text-[24px]">List.am Մուտք</p>
+          <input type="text" placeholder="Հեռախոս կամ էլ․փոստ" className="p-[15px] rounded-[10px] w-[450px] border border-gray-200" />
+          <input type="text" placeholder="Գաղտնաբառ" className="p-[15px] rounded-[10px] w-[450px] border border-gray-200" />
+          <button className="bg-blue-600 text-white p-[15px] rounded-[10px] w-[450px] text-center">Մուտք</button>
+        </div>
 
-                <div className="flex flex-col gap-[15px] justify-center items-center">
-                    <p className="bg-lime-50 p-[10px] rounded-[15px] flex items-cente gap-[10px]"><img src="https://www.list.am/img/redesign/icons/verified-user-green.svg" alt="" />Հաստատված օգտատեր</p>
-                    <p className="text-[20px]">Առանձնացեք imID նշանով</p>
-                    <button className="w-[450px] bg-black text-white text-align p-[18px] rounded-[10px]">Մուտք imID-ով</button>
+        <div className="flex flex-col gap-[15px] justify-center items-center">
+          <p className="bg-lime-50 p-[10px] rounded-[15px] flex items-cente gap-[10px]"><img src="https://www.list.am/img/redesign/icons/verified-user-green.svg" alt="" />Հաստատված օգտատեր</p>
+          <p className="text-[20px]">Առանձնացեք imID նշանով</p>
+          <button className="w-[450px] bg-black text-white text-align p-[18px] rounded-[10px]">Մուտք imID-ով</button>
+          <p className="text-center text-[20px]">կամ</p>
 
-                </div>
-            </div>
+        </div>
+      </div>
     </div>
   )
 }
