@@ -19,6 +19,7 @@ export default function Section1() {
             <img className="w-[50px]" src="https://www.list.am/img/social-login/google.svg" alt="" />
             <img className="w-[50px]" src="https://www.list.am/img/social-login/fb.svg" alt="" />
             <img className="w-[50px]" src="https://www.list.am/img/social-login/mailru.svg" alt="" />
+            <img className="w-[50px]" src="https://www.list.am/img/social-login/vk.svg" alt="" />
 
           </div>
           
