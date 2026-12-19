@@ -15,7 +15,11 @@ export default function Section1() {
           <p className="text-[20px]">Առանձնացեք imID նշանով</p>
           <button className="w-[450px] bg-black text-white text-align p-[18px] rounded-[10px]">Մուտք imID-ով</button>
           <p className="text-center text-[20px]">կամ</p>
+          <div className="flex gap-[50px]">
+            <img className="w-[50px]" src="https://www.list.am/img/social-login/google.svg" alt="" />
 
+          </div>
+          
         </div>
       </div>
     </div>
