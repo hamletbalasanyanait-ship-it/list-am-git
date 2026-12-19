@@ -18,6 +18,7 @@ export default function Section1() {
           <div className="flex gap-[50px]">
             <img className="w-[50px]" src="https://www.list.am/img/social-login/google.svg" alt="" />
             <img className="w-[50px]" src="https://www.list.am/img/social-login/fb.svg" alt="" />
+            <img className="w-[50px]" src="https://www.list.am/img/social-login/mailru.svg" alt="" />
 
           </div>
           
