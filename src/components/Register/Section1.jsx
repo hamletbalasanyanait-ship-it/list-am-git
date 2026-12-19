@@ -13,6 +13,7 @@ export default function Section1() {
                 <div className="flex flex-col gap-[15px] justify-center items-center">
                     <p className="bg-lime-50 p-[10px] rounded-[15px] flex items-cente gap-[10px]"><img src="https://www.list.am/img/redesign/icons/verified-user-green.svg" alt="" />Հաստատված օգտատեր</p>
                     <p className="text-[20px]">Առանձնացեք imID նշանով</p>
+                    <button className="w-[450px] bg-black text-white text-align p-[18px] rounded-[10px]">Մուտք imID-ով</button>
 
                 </div>
             </div>
