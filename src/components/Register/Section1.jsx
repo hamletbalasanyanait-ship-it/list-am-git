@@ -17,6 +17,7 @@ export default function Section1() {
           <p className="text-center text-[20px]">կամ</p>
           <div className="flex gap-[50px]">
             <img className="w-[50px]" src="https://www.list.am/img/social-login/google.svg" alt="" />
+            <img className="w-[50px]" src="https://www.list.am/img/social-login/fb.svg" alt="" />
 
           </div>
           
