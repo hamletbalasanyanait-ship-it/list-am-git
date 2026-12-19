@@ -7,7 +7,7 @@ export default function Section1() {
                     <p className="text-[24px]">List.am Մուտք</p>
                     <input type="text" placeholder="Հեռախոս կամ էլ․փոստ" className="p-[15px] rounded-[10px] w-[450px] border border-gray-200" />
                     <input type="text" placeholder="Գաղտնաբառ" className="p-[15px] rounded-[10px] w-[450px] border border-gray-200" />
-
+                    <button className="bg-blue-600 text-white p-[15px] rounded-[10px] w-[450px] text-center">Մուտք</button>
                 </div>
 
                
