@@ -25,7 +25,7 @@ export default function
                     </div>
                     <div className="flex justify-between pr-[20px] pl-[20px]  items-center">
                         <p className="text-gray-500 text-[20px]">Ձեր հաղորդագրությունը</p>
-
+                        <input className="p-[12px] rounded-[10px] w-[400px] h-[150px] bg-white border border-gray-300" type="text" />
                     </div>
                     
                 </div>
