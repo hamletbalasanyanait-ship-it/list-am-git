@@ -347,6 +347,15 @@ export const regularListings = {
             "details": "2 սեն., 70 քմ, 6/9 հարկ",
             "location": "Էրեբունի"
         },
+        {
+            "id": 24,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": null,
+            "price": "$299,000",
+            "title": "3 սենյականոց բնակարան Իսակովի կենտրոնում",
+            "details": "3 սեն., 98 քմ, 10/14 հարկ",
+            "location": "Շենգավիթ"
+        },
         
     ]
 }
