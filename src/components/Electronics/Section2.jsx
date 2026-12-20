@@ -1,4 +1,4 @@
-import React from 'react'
+
 import { electronicsTop, electronicsRegular } from '../../data/electronics'
 
 function ListingCard({ item, highlighted }) {

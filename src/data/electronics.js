@@ -79,5 +79,19 @@ export const electronicsTop = [
         "details": "Արծաթագույն, 256 GB",
         "location": "Կենտրոն"
     },
+    {
+        "id": 9,
+        "image": "https://img.list.am/g/369/103183369.webp",
+        "badge": null,
+        "promo": null,
+        "price": "35,000 ֏",
+        "title": "Սպորտային ակնոց (ray ban meta2)",
+        "details": null,
+        "location": "Կենտրոն"
+    }
+]
+
+export const electronicsRegular = [
+    
     
 ]
