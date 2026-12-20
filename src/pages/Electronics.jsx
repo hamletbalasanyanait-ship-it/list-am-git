@@ -8,6 +8,7 @@ export default function Electronics() {
         <Header />
         <Section1 />
         <Section2 />
+        <Footer />
     </div>
   )
 }
