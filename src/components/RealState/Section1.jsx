@@ -62,7 +62,7 @@ export default function Section1() {
 
                     <a href="#" className="group text-center">
                         <div className="flex h-40 items-center justify-center overflow-hidden rounded-xl bg-gray-100 transition group-hover:bg-gray-200">
-                           
+                            <img src="https://category-assets.list.am/category-illustrations/269/tile-991e1109e2f92330.webp" alt="Նորակառույց" className="h-32 w-auto object-contain" />
                         </div>
                         
                     </a>
