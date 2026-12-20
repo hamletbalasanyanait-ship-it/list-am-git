@@ -220,7 +220,7 @@ export const regularListings = {
             "details": "3 սեն., 91 քմ, 8/18 հարկ",
             "location": "Արաբկիր"
         },
-
+        
         {
             "id": 10,
             "image": "https://img.list.am/g/912/103366912.webp",
@@ -239,7 +239,6 @@ export const regularListings = {
             "details": "3 սեն., 96 քմ, 12/18 հարկ",
             "location": "Արաբկիր"
         },
-
         {
             "id": 12,
             "image": "https://img.list.am/g/912/103366912.webp",
@@ -249,5 +248,15 @@ export const regularListings = {
             "details": "4 սեն., 126 քմ, 4/4 հարկ",
             "location": "Կենտրոն"
         },
+        {
+            "id": 13,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": "Գործակալություն",
+            "price": "$421,000",
+            "title": "4 սենյականոց բնակարան նորակառույց շենքում Վերին",
+            "details": "4 սեն., 143 քմ, 8/8 հարկ",
+            "location": "Կենտրոն"
+        },
+        
     ]
 }
