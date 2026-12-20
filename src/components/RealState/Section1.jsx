@@ -5,7 +5,23 @@ export default function Section1() {
         <section className="mx-auto mt-3 max-w-[1283px] rounded-2xl bg-white px-8 py-8 shadow-sm">
       <h2 className="mb-6 text-3xl font-bold text-gray-900">Գտեք Ձեր տունը</h2>
 
-      
+      <div className="flex flex-wrap items-center gap-2 rounded-xl border border-gray-200 p-2">
+        <button className="flex items-center gap-2 rounded-lg px-5 py-3.5 text-base font-medium text-gray-800 hover:bg-gray-50">
+          Գնել <span className="text-xs">▾</span>
+        </button>
+
+
+        <div className="ml-auto flex items-center gap-2">
+          <button className="rounded-lg bg-gray-100 p-3.5 text-lg hover:bg-gray-200" aria-label="Քարտեզ">
+            🗺
+          </button>
+          <button className="rounded-lg bg-blue-50 px-6 py-3.5 text-base font-semibold text-blue-600 hover:bg-blue-100">
+            Ցուցադրել 22 000+
+          </button>
+        </div>
+      </div>
+
+
     </section>
     </div>
   );
