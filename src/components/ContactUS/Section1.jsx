@@ -18,11 +18,15 @@ export default function
                     <p className="text-blue-500 text-[24px]">Ինչո՞ւ են հեռացվում և արգելափակվում հայտարարությունները</p>
                     <p className="text-blue-500 text-[24px]">Ինչպե՞ս տեղեկացնել խախտման մասին</p>
                 </div>
-                <div className="flex flex-col gap-[10px] w-[950px] bg-gray-200 rounded-[15px] p-[17px] mt-[50px]">
+                <div className="flex flex-col gap-[25px] w-[950px] bg-gray-200 rounded-[15px] p-[17px] mt-[50px] ">
                     <div className="flex justify-between pr-[20px] pl-[20px] items-center">
                         <p className="text-gray-500 text-[20px]">Ձեր Էլ.փոստի հասցեն</p>
                         <input className="p-[12px] rounded-[10px] w-[400px] bg-white border border-gray-300" type="text" />
                     </div>
+                    <div className="flex justify-between pr-[20px] pl-[20px]  items-center">
+
+                    </div>
+                    
                 </div>
             </div>
         </div >
