@@ -326,5 +326,14 @@ export const electronicsRegular = [
         "details": "Սև",
         "location": "Նոր Նորք"
     },
+    {
+        "id": 27,
+        "image": "https://img.list.am/g/369/103183369.webp",
+        "badge": null,
+        "price": "420,000 ֏",
+        "title": "DJI Mini 3 Pro Fly More",
+        "details": "Մոխրագույն",
+        "location": "Շենգավիթ"
+    },
    
 ]
