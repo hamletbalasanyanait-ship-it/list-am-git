@@ -329,6 +329,15 @@ export const regularListings = {
             "details": "1 սեն., 36 քմ, 18/18 հարկ",
             "location": "Նոր Նորք"
         },
+        {
+            "id": 22,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": "Գործակալություն",
+            "price": "$339,000",
+            "title": "2 սենյականոց բնակարան Կոմիտասի կենտրոնում",
+            "details": "2 սեն., 82 քմ, 2/10 հարկ",
+            "location": "Արաբկիր"
+        },
         
     ]
 }
