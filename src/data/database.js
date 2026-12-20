@@ -1,0 +1,154 @@
+export const findHome = {
+    "title": "Գտեք Ձեր տունը",
+    "subtitle": "Ընտրեք գործարքի տեսակը",
+    "filters": [
+        "Գնել",
+        "Բնակարաններ",
+        "Սենյակներ",
+        "Գին",
+        "Հայաստան"
+    ],
+    "mapLabel": "Քարտեզ",
+    "showButton": "Ցուցադրել 22 000+",
+    "categories": [
+        {
+            "id": 1,
+            "label": "Վաճառք",
+            "image": "https://category-assets.list.am/category-illustrations/62/tile-def7c3ddb4e8b8ff.webp"
+        },
+        {
+            "id": 2,
+            "label": "Երկարաժամկետ",
+            "image": "https://category-assets.list.am/category-illustrations/63/tile-e09a9c9632a0ee2e.webp"
+        },
+        {
+            "id": 3,
+            "label": "Օրավարձով",
+            "image": "https://category-assets.list.am/category-illustrations/222/tile-3162f58d4c275690.webp"
+        },
+        {
+            "id": 4,
+            "label": "Նորակառույց",
+            "image": "https://category-assets.list.am/category-illustrations/269/tile-991e1109e2f92330.webp"
+        },
+        {
+            "id": 5,
+            "label": "Արտերկրում",
+            "image": "https://category-assets.list.am/category-illustrations/1453/tile-e147b6fe75aab2e4.webp"
+        }
+    ]
+}
+
+export const listings = [
+    {
+        "id": 1,
+        "image": "https://img.list.am/g/912/103366912.webp",
+        "badge": "Շտապ",
+        "badgeType": "urgent",
+        "price": "320,000 ֏ ամսական",
+        "title": "Մեկ հարկանի քարե տուն Նորքի 2-րդ փողոցում Նորք-Մարաշում",
+        "verified": false,
+        "details": "3 սեն.",
+        "location": "Նորք-Մարաշ"
+    },
+    {
+        "id": 2,
+        "image": "https://img.list.am/g/912/103366912.webp",
+        "badge": null,
+        "badgeType": null,
+        "price": "300,000 ֏ ամսական",
+        "title": "2 սենյականոց բնակարան նորակառույց շենքում Նորաշեն",
+        "verified": false,
+        "details": "2 սեն., 50 քմ, 7/12 հարկ",
+        "location": "Աջափնյակ"
+    },
+    {
+        "id": 3,
+        "image": "https://img.list.am/g/912/103366912.webp",
+        "badge": null,
+        "badgeType": null,
+        "price": "25,000 ֏ ամսական",
+        "title": "Սենյակ 65 քմ Սիլիկյան 12-րդ փողոցում Աջափնյակում",
+        "verified": false,
+        "details": "4/4 հարկ",
+        "location": "Աջափնյակ"
+    },
+    {
+        "id": 4,
+        "image": "https://img.list.am/g/912/103366912.webp",
+        "badge": "Գործակալություն",
+        "badgeType": "agency",
+        "price": "$50,000 ամսական",
+        "title": "Հյուրանոց Սահակ Պարթևի փողոցում Աջափնյակում, 8,300 քմ",
+        "verified": false,
+        "details": "8300 քմ",
+        "location": "Աջափնյակ"
+    },
+    {
+        "id": 5,
+        "image": "https://img.list.am/g/912/103366912.webp",
+        "badge": null,
+        "badgeType": null,
+        "price": "50,000,000 ֏",
+        "title": "2 սենյականոց բնակարան նորակառույց շենքում Ֆուչիկի փողոցում",
+        "verified": false,
+        "details": "2 սեն., 58 քմ, 3/10 հարկ",
+        "location": "Աջափնյակ"
+    },
+    {
+        "id": 6,
+        "image": "https://img.list.am/g/912/103366912.webp",
+        "badge": "Գործակալություն",
+        "badgeType": "agency",
+        "price": "$319,000",
+        "title": "4 սենյականոց բնակարան Նալբանդյան փողոցում",
+        "verified": false,
+        "details": "4 սեն., 135 քմ, 6/6 հարկ",
+        "location": "Կենտրոն"
+    },
+    {
+        "id": 7,
+        "image": "https://img.list.am/g/912/103366912.webp",
+        "badge": null,
+        "badgeType": null,
+        "price": "350,000 ֏ ամսական",
+        "title": "2 սենյականոց բնակարան Կոմիտասի պողոտայում",
+        "verified": false,
+        "details": "2 սեն., 45 քմ, 3/5 հարկ",
+        "location": "Արաբկիր"
+    },
+    {
+        "id": 8,
+        "image": "https://img.list.am/g/912/103366912.webp",
+        "badge": "Գործակալություն",
+        "badgeType": "agency",
+        "price": "$175,000",
+        "title": "2 սենյականոց բնակարան նորակառույց շենքում Կարապետ",
+        "verified": false,
+        "details": "2 սեն., 50 քմ, 10/15 հարկ",
+        "location": "Քանաքեռ-Զեյթուն"
+    }
+]
+
+export const topListings = {
+    title: "Թոփ հայտարարություններ",
+    warning: "Գույքը ստուգված չէ",
+    items: listings,
+}
+
+export const regularListings = {
+    "title": "Սովորական հայտարարություններ",
+    "items": [
+        {
+            "id": 1,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": "Գործակալություն",
+            "price": "$390,000",
+            "title": "3 սենյականոց բնակարան Պուշկինի փողոցում կենտրոնում",
+            "details": "3 սեն., 84 քմ, 4/4 հարկ",
+            "location": "Կենտրոն"
+        },
+        
+        
+    ]
+}
