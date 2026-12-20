@@ -374,6 +374,15 @@ export const regularListings = {
             "details": "1 սեն., 36 քմ, 2/9 հարկ",
             "location": "Դավթաշեն"
         },
+        {
+            "id": 27,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": null,
+            "price": "$326,000",
+            "title": "4 սենյականոց բնակարան քարե շենքում Կոմիտաս",
+            "details": "4 սեն., 102 քմ, 13/18 հարկ",
+            "location": "Դավթաշեն"
+        },
         
     ]
 }
