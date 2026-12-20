@@ -563,6 +563,14 @@ export const regularListings = {
             "details": "5 սեն., 146 քմ, 8/12 հարկ",
             "location": "Ավան"
         },
-        
+        {
+            "id": 48,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": "Գործակալություն",
+            "price": "$258,000",
+            "title": "5 սենյականոց բնակարան Տիգրան Մեծի կենտրոնում",
+            "details": "5 սեն., 193 քմ, 5/18 հարկ",
+            "location": "Դավթաշեն"
+        },
     ]
 }
