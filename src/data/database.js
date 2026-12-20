@@ -518,6 +518,15 @@ export const regularListings = {
             "details": "3 սեն., 86 քմ, 1/9 հարկ",
             "location": "Նոր Նորք"
         },
+        {
+            "id": 43,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": "Գործակալություն",
+            "price": "$301,000",
+            "title": "3 սենյականոց բնակարան Սայաթ-Նովաի փողոցում",
+            "details": "3 սեն., 76 քմ, 5/10 հարկ",
+            "location": "Կենտրոն"
+        },
         
     ]
 }
