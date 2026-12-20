@@ -482,6 +482,15 @@ export const regularListings = {
             "details": "3 սեն., 78 քմ, 2/6 հարկ",
             "location": "Մալաթիա-Սեբաստիա"
         },
+        {
+            "id": 39,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": null,
+            "price": "$374,000",
+            "title": "1 սենյականոց բնակարան նորակառույց շենքում Տիգրան Մեծ",
+            "details": "1 սեն., 41 քմ, 13/14 հարկ",
+            "location": "Շենգավիթ"
+        },
         
     ]
 }
