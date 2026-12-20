@@ -54,6 +54,9 @@ export default function Section1() {
                     </a>
 
                     <a href="#" className="group text-center">
+                        <div className="flex h-40 items-center justify-center overflow-hidden rounded-xl bg-gray-100 transition group-hover:bg-gray-200">
+                        
+                        </div>
                         
                     </a>
 
