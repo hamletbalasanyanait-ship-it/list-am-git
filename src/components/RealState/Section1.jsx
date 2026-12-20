@@ -18,6 +18,9 @@ export default function Section1() {
           Սենյակներ <span className="text-xs">▾</span>
         </button>
         <span className="hidden h-7 w-px bg-gray-200 md:block"></span>
+        <button className="flex items-center gap-2 rounded-lg px-5 py-3.5 text-base font-medium text-gray-800 hover:bg-gray-50">
+          Գին <span className="text-xs">▾</span>
+        </button>
 
 
         <div className="ml-auto flex items-center gap-2">
