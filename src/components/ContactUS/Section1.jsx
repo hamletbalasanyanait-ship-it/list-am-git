@@ -42,6 +42,10 @@ export default function
                             <input className="p-[12px] rounded-[10px] w-[100px]  bg-white border border-gray-300" type="text" />
                         </div>
                     </div>
+
+                    <div className="flex justify-center">
+                        
+                    </div>
                 </div>
             </div>
         </div >
