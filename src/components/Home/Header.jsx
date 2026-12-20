@@ -33,9 +33,11 @@ const count = useLikeStore((state) => state.likedItems.length);
           >
             Տեղեկանք
           </Link>
+          <Link to="/contactus">
           <p className="text-white text-[18px] text-center cursor-pointer">
             Հետադարձ կապ
           </p>
+          </Link>
         </div>
 
         <img
