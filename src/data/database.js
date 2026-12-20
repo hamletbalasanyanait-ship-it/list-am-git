@@ -275,6 +275,15 @@ export const regularListings = {
             "details": "4 սեն., 133 քմ, 10/16 հարկ",
             "location": "Քանաքեռ-Զեյթուն"
         },
+        {
+            "id": 16,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": null,
+            "price": "$112,000",
+            "title": "Ընդարձակ 1 սենյականոց բնակարան Քուչակ թաղամասում",
+            "details": "1 սեն., 54 քմ, 3/9 հարկ",
+            "location": "Ավան"
+        },
         
     ]
 }
