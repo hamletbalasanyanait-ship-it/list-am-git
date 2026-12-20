@@ -46,7 +46,10 @@ export default function Section1() {
                         <span className="mt-3 block text-base font-medium text-gray-800">Վաճառք</span>
                     </a>
 
-                   
+                    <a href="#" className="group text-center">
+                        
+                    </a>
+
                 </div>
             </section>
         </div>
