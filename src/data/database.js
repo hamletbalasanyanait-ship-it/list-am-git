@@ -500,6 +500,15 @@ export const regularListings = {
             "details": "2 սեն., 72 քմ, 2/14 հարկ",
             "location": "Նուբարաշեն"
         },
+        {
+            "id": 41,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": null,
+            "price": "$347,000",
+            "title": "2 սենյականոց բնակարան քարե շենքում Հերացի",
+            "details": "2 սեն., 54 քմ, 2/5 հարկ",
+            "location": "Նորք-Մարաշ"
+        },
         
     ]
 }
