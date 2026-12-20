@@ -464,6 +464,15 @@ export const regularListings = {
             "details": "3 սեն., 111 քմ, 4/10 հարկ",
             "location": "Կենտրոն"
         },
+        {
+            "id": 37,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": null,
+            "price": "$144,000",
+            "title": "1 սենյականոց բնակարան Մոսկովյանի փողոցում",
+            "details": "1 սեն., 40 քմ, 9/18 հարկ",
+            "location": "Քանաքեռ-Զեյթուն"
+        },
         
     ]
 }
