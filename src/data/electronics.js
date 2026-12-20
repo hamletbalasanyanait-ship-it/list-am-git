@@ -290,5 +290,14 @@ export const electronicsRegular = [
         "details": "Սև",
         "location": "Կենտրոն"
     },
+    {
+        "id": 23,
+        "image": "https://img.list.am/g/369/103183369.webp",
+        "badge": null,
+        "price": "215,000 ֏",
+        "title": "Apple iPhone 14, 128 GB",
+        "details": "Կապույտ, 128 GB",
+        "location": "Աջափնյակ"
+    },
    
 ]
