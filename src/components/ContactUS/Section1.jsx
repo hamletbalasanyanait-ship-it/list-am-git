@@ -14,9 +14,9 @@ export default function
                 <p className="text-[20px] ">Խնդրում ենք նկարագրել Ձեր հարցը հնարավորինս մանրամասն: Եթե Ձեր հարցը կապված է <br /> արդեն գոյություն ունեցող հայտարարության <br /> հետ, խնդրում ենք նշել հայտարարության համարը:</p>
                 <p className="text-[32px] font-bold">Օգտակար տեղեկություն</p>
                 <div className="flex flex-col gap-[5px]">
-                    <p className="text-blue-500 text-[24px]">Հաճախակի տրվող հարցեր</p>
-                    <p className="text-blue-500 text-[24px]">Ինչո՞ւ են հեռացվում և արգելափակվում հայտարարությունները</p>
-                    <p className="text-blue-500 text-[24px]">Ինչպե՞ս տեղեկացնել խախտման մասին</p>
+                    <p className="text-blue-500 text-[24px]"><ins>Հաճախակի տրվող հարցեր</ins></p>
+                    <p className="text-blue-500 text-[24px]"><ins>Ինչո՞ւ են հեռացվում և արգելափակվում հայտարարությունները</ins></p>
+                    <p className="text-blue-500 text-[24px]"><ins>Ինչպե՞ս տեղեկացնել խախտման մասին</ins></p>
                 </div>
                 <div className="flex flex-col gap-[25px] w-[950px] bg-gray-200 rounded-[15px] p-[17px] mt-[50px] ">
                     <div className="flex justify-between pr-[20px] pl-[20px] items-center">
