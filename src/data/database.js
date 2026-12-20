@@ -338,6 +338,15 @@ export const regularListings = {
             "details": "2 սեն., 82 քմ, 2/10 հարկ",
             "location": "Արաբկիր"
         },
+        {
+            "id": 23,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": null,
+            "price": "$122,000",
+            "title": "2 սենյականոց բնակարան Հերացիի կենտրոնում",
+            "details": "2 սեն., 70 քմ, 6/9 հարկ",
+            "location": "Էրեբունի"
+        },
         
     ]
 }
