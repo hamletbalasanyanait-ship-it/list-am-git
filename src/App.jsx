@@ -5,7 +5,7 @@ import ListDelivery from "./pages/ListDelivery"
 import Liked from "./pages/Liked";
 import Register from "./pages/Register";
 import ContactUs from "./pages/ContactUs";
-
+import RealState from "./pages/RealState";
 import LIstSell from "./pages/LIstSell";
 
 export default function App() {
@@ -18,6 +18,7 @@ export default function App() {
       <Route path="/liked" element={<Liked />} />
       <Route path="/register" element={<Register />} />
       <Route path="/contactus" element={<ContactUs />} />
+      <Route path="/realstate" element={<RealState />} />
     </Routes>
   );
 }

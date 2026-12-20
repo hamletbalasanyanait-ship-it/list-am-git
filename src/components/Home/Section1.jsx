@@ -1,4 +1,4 @@
-
+import { Link } from "react-router-dom";
 export default function Section1() {
   return (
     <div>
@@ -14,10 +14,12 @@ export default function Section1() {
 
 
                 <div className="flex justify-center items-center gap-[20px] mt-[20px]" >
+                    <Link to="/realstate">
                     <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
                         <p className="text-lg">Անշարժ գույք</p>
                         <img className="w-[140px] ml-[90px] mt-[35px] " src="https://category-assets.list.am/category-illustrations/54/home_web-a3bef04a5291b557.png" alt="" />
                     </div>
+                    </Link>
                     <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
                         <p className="text-lg">Տրանսպորտ</p>
                         <img className="w-[140px] ml-[90px] mt-[35px]" src="https://category-assets.list.am/category-illustrations/16/home_web-c153b29573c0a515.png" alt="" />
