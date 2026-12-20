@@ -353,5 +353,13 @@ export const electronicsRegular = [
         "details": "Սպիտակ",
         "location": "Շենգավիթ"
     },
-   
+    {
+        "id": 30,
+        "image": "https://img.list.am/g/369/103183369.webp",
+        "badge": null,
+        "price": "320,000 ֏",
+        "title": "Sony PlayStation 5 Slim",
+        "details": "Սև/սպիտակ",
+        "location": "Աջափնյակ"
+    }
 ]
