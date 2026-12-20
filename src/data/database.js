@@ -554,6 +554,15 @@ export const regularListings = {
             "details": "3 սեն., 84 քմ, 5/6 հարկ",
             "location": "Էրեբունի"
         },
+        {
+            "id": 47,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": null,
+            "price": "$305,000",
+            "title": "5 սենյականոց բնակարան Նալբանդյանի կենտրոնում",
+            "details": "5 սեն., 146 քմ, 8/12 հարկ",
+            "location": "Ավան"
+        },
         
     ]
 }
