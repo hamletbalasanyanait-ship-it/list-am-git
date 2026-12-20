@@ -39,7 +39,10 @@ export default function Section1() {
                 <p className="mb-4 mt-8 text-base text-gray-500">Ընտրեք գործարքի տեսակը</p>
 
                 <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
-                    
+                    <a href="#" className="group text-center">
+
+                    </a>
+
                    
                 </div>
             </section>
