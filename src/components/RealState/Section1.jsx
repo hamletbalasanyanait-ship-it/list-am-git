@@ -60,6 +60,13 @@ export default function Section1() {
                         <span className="mt-3 block text-base font-medium text-gray-800">Օրավարձով</span>
                     </a>
 
+                    <a href="#" className="group text-center">
+                        <div className="flex h-40 items-center justify-center overflow-hidden rounded-xl bg-gray-100 transition group-hover:bg-gray-200">
+                            <img src="https://category-assets.list.am/category-illustrations/269/tile-991e1109e2f92330.webp" alt="Նորակառույց" className="h-32 w-auto object-contain" />
+                        </div>
+                        <span className="mt-3 block text-base font-medium text-gray-800">Նորակառույց</span>
+                    </a>
+
                 </div>
             </section>
         </div>
