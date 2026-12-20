@@ -30,7 +30,9 @@ export default function Section1() {
           <button className="rounded-lg bg-gray-100 p-3.5 text-lg hover:bg-gray-200" aria-label="Քարտեզ">
             🗺
           </button>
-         
+          <button className="rounded-lg bg-blue-50 px-6 py-3.5 text-base font-semibold text-blue-600 hover:bg-blue-100">
+            Ցուցադրել 22 000+
+          </button>
         </div>
       </div>
 
