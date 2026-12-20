@@ -6,7 +6,13 @@ export default function
         <div className="flex flex-col gap-[10px] pl-[400px] pr-[400px]">
             <p className="text-gray-400"> <span className="hover:text-blue-500">Գլխավոր</span> - <span className="hover:text-blue-500">Էլեկտրոնիկա</span></p>
             <p className="font-bold text-[48px]">Էլեկտրոնիկա</p>
-            
+            <div className="flex gap-[15px] items-center justify-center">
+                <div className="flex flex-col gap-[5px] bg-gray-100 justify-center items-center p-[10px] rounded-[12px] w-[240px]">
+                    <img src="https://category-assets.list.am/category-illustrations/36/tile-b4f2369af2eb58e3.webp" alt="" className="w-[100px]" />
+                    <p className="text-center">Հեռախոսներ և պլանշետներ</p>
+                </div>
+
+            </div>
         </div>
     </div>
   )
