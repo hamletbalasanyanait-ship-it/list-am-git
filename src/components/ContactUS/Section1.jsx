@@ -18,6 +18,7 @@ export default function
                     <p className="text-blue-500 text-[24px]">Ինչո՞ւ են հեռացվում և արգելափակվում հայտարարությունները</p>
                     <p className="text-blue-500 text-[24px]">Ինչպե՞ս տեղեկացնել խախտման մասին</p>
                 </div>
+                <div className=""></div>
         </div>   
     </div >
   )
