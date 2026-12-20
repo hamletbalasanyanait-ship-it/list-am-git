@@ -2,7 +2,7 @@
 export default function
     () {
     return (
-        <div>
+        <div >
             <div className="flex flex-col pl-[400px] pr-[400px]  gap-[25px]">
                 <p>
                     <span className="text-gray-400 cursor-pointer hover:text-blue-400 ; ">Գլխավոր - </span>
