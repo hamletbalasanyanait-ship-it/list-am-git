@@ -31,7 +31,7 @@ export default function
                         <p className="text-gray-500 text-[20px]">Կցել նկար</p>
                         <div className="w-[400px] h-[170px] flex items-center justify-center p-[20px] rounded-[20px] border border-gray-300 bg-white">
                             <img src="https://www.list.am/img/uploader-icon.svg" alt="" />
-
+                            <p className="text-[18px]">Քաշեք ֆայլերը կամ <ins>վերբեռնեք սարքից</ins></p>
                         </div>
                     </div>
                 </div>
