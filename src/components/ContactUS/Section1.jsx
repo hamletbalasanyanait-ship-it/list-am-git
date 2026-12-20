@@ -16,6 +16,7 @@ export default function
                 <div className="flex flex-col gap-[5px]">
                     <p className="text-blue-500 text-[24px]">Հաճախակի տրվող հարցեր</p>
                     <p className="text-blue-500 text-[24px]">Ինչո՞ւ են հեռացվում և արգելափակվում հայտարարությունները</p>
+                    <p className="text-blue-500 text-[24px]">Ինչպե՞ս տեղեկացնել խախտման մասին</p>
                 </div>
         </div>   
     </div >
