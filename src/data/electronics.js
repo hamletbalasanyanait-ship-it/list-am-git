@@ -308,5 +308,14 @@ export const electronicsRegular = [
         "details": "Սև, 128 GB",
         "location": "Գյումրի"
     },
+    {
+        "id": 25,
+        "image": "https://img.list.am/g/369/103183369.webp",
+        "badge": "Կազմակերպություն",
+        "price": "225,000 ֏",
+        "title": "Canon EOS 250D + 18-55 մմ",
+        "details": "Սև",
+        "location": "Աջափնյակ"
+    },
    
 ]
