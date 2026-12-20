@@ -257,6 +257,15 @@ export const regularListings = {
             "details": "4 սեն., 143 քմ, 8/8 հարկ",
             "location": "Կենտրոն"
         },
+        {
+            "id": 14,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": "Գործակալություն",
+            "price": "$1,300,000",
+            "title": "4 սենյականոց բնակարան նորակառույց շենքում",
+            "details": "4 սեն., 163 քմ, 5/10 հարկ",
+            "location": "Կենտրոն"
+        },
         
     ]
 }
