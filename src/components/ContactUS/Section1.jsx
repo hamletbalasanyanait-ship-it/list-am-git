@@ -44,7 +44,7 @@ export default function
                     </div>
 
                     <div className="flex justify-center">
-                        
+                        <button className="text-white rounded-[10px] bg-blue-500 p-[12px] text-[20px] w-[150px] mt-[20px] cursor-pointer " >Ուղարկել</button>
                     </div>
                 </div>
             </div>
