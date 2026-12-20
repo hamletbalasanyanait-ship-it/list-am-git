@@ -146,6 +146,14 @@ export const electronicsRegular = [
         "details": "Ալմաստային, 256 GB",
         "location": "Կենտրոն"
     },
-    
+    {
+        "id": 7,
+        "image": "https://img.list.am/g/369/103183369.webp",
+        "badge": "Կազմակերպություն",
+        "price": "474,000 ֏",
+        "title": "Apple iPhone 17 Pro Max, 256 GB, նարնջագույն",
+        "details": "Նարնջագույն, 256 GB",
+        "location": "Կենտրոն"
+    },
     
 ]
