@@ -344,5 +344,14 @@ export const electronicsRegular = [
         "details": "Սև",
         "location": "Նոր Նորք"
     },
+    {
+        "id": 29,
+        "image": "https://img.list.am/g/369/103183369.webp",
+        "badge": "Կազմակերպություն",
+        "price": "75,000 ֏",
+        "title": "AirPods Pro 2",
+        "details": "Սպիտակ",
+        "location": "Շենգավիթ"
+    },
    
 ]
