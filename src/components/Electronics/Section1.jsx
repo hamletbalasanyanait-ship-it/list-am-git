@@ -27,6 +27,10 @@ export default function
                         <img src="https://category-assets.list.am/category-illustrations/492/tile-8e01456a0deb6666.webpp" alt="" className="w-[100px]" />
                         <p className="text-center">TV և վիդեո</p>
                     </div>
+                    <div className="flex flex-col gap-[5px] bg-gray-100 justify-center items-center p-[10px] rounded-[12px] w-[240px]">
+                        <img src="https://category-assets.list.am/category-illustrations/493/tile-c45a6ea280c295bd.webp" alt="" className="w-[100px]" />
+                        <p className="text-center">Ֆոտո և վիդեոտեխնիկա</p>
+                    </div>
                 </div>
             </div>
         </div>
