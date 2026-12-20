@@ -34,6 +34,10 @@ export default function
                             <p className="text-[18px]">Քաշեք ֆայլերը կամ <ins>վերբեռնեք սարքից</ins></p>
                         </div>
                     </div>
+
+                    <div className="flex justify-between pr-[20px] pl-[20px]  items-center">
+                        
+                    </div>
                 </div>
             </div>
         </div >
