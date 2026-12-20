@@ -299,5 +299,14 @@ export const electronicsRegular = [
         "details": "Կապույտ, 128 GB",
         "location": "Աջափնյակ"
     },
+    {
+        "id": 24,
+        "image": "https://img.list.am/g/369/103183369.webp",
+        "badge": null,
+        "price": "320,000 ֏",
+        "title": "Apple iPhone 15 Pro, 128 GB",
+        "details": "Սև, 128 GB",
+        "location": "Գյումրի"
+    },
    
 ]
