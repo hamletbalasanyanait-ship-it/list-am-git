@@ -36,6 +36,7 @@ export default function
                     </div>
 
                     <div className="flex justify-between pr-[20px] pl-[20px]  items-center">
+                        <p className="text-gray-500 text-[20px]">Կցել նկար</p>
                         
                     </div>
                 </div>
