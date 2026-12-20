@@ -317,5 +317,14 @@ export const electronicsRegular = [
         "details": "Սև",
         "location": "Աջափնյակ"
     },
+    {
+        "id": 26,
+        "image": "https://img.list.am/g/369/103183369.webp",
+        "badge": null,
+        "price": "150,000 ֏",
+        "title": "GoPro Hero 11 Black",
+        "details": "Սև",
+        "location": "Նոր Նորք"
+    },
    
 ]
