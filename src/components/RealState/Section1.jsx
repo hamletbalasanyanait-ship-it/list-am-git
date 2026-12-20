@@ -40,7 +40,10 @@ export default function Section1() {
 
                 <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
                     <a href="#" className="group text-center">
-
+                        <div className="flex h-40 items-center justify-center overflow-hidden rounded-xl bg-gray-100 transition group-hover:bg-gray-200">
+                            
+                        </div>
+                        
                     </a>
 
                    
