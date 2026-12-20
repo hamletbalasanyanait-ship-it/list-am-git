@@ -1,43 +1,4 @@
-export const findHome = {
-    "title": "Գտեք Ձեր տունը",
-    "subtitle": "Ընտրեք գործարքի տեսակը",
-    "filters": [
-        "Գնել",
-        "Բնակարաններ",
-        "Սենյակներ",
-        "Գին",
-        "Հայաստան"
-    ],
-    "mapLabel": "Քարտեզ",
-    "showButton": "Ցուցադրել 22 000+",
-    "categories": [
-        {
-            "id": 1,
-            "label": "Վաճառք",
-            "image": "https://category-assets.list.am/category-illustrations/62/tile-def7c3ddb4e8b8ff.webp"
-        },
-        {
-            "id": 2,
-            "label": "Երկարաժամկետ",
-            "image": "https://category-assets.list.am/category-illustrations/63/tile-e09a9c9632a0ee2e.webp"
-        },
-        {
-            "id": 3,
-            "label": "Օրավարձով",
-            "image": "https://category-assets.list.am/category-illustrations/222/tile-3162f58d4c275690.webp"
-        },
-        {
-            "id": 4,
-            "label": "Նորակառույց",
-            "image": "https://category-assets.list.am/category-illustrations/269/tile-991e1109e2f92330.webp"
-        },
-        {
-            "id": 5,
-            "label": "Արտերկրում",
-            "image": "https://category-assets.list.am/category-illustrations/1453/tile-e147b6fe75aab2e4.webp"
-        }
-    ]
-}
+
 
 export const listings = [
     {
