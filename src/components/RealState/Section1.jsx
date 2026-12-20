@@ -50,7 +50,7 @@ export default function Section1() {
                         <div className="flex h-40 items-center justify-center overflow-hidden rounded-xl bg-gray-100 transition group-hover:bg-gray-200">
                             <img src="https://category-assets.list.am/category-illustrations/63/tile-e09a9c9632a0ee2e.webp" alt="Երկարաժամկետ" className="h-32 w-auto object-contain" />
                         </div>
-                        
+                        <span className="mt-3 block text-base font-medium text-gray-800">Երկարաժամկետ</span>
                     </a>
 
                 </div>
