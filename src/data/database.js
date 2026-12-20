@@ -536,6 +536,15 @@ export const regularListings = {
             "details": "3 սեն., 121 քմ, 5/16 հարկ",
             "location": "Աջափնյակ"
         },
+        {
+            "id": 45,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": null,
+            "price": "$76,000",
+            "title": "2 սենյականոց բնակարան Բագրատունյացի կենտրոնում",
+            "details": "2 սեն., 59 քմ, 5/6 հարկ",
+            "location": "Նոր Նորք"
+        },
         
     ]
 }
