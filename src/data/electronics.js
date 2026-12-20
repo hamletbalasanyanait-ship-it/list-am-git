@@ -128,5 +128,14 @@ export const electronicsRegular = [
         "details": "60\" - 69\"",
         "location": "Շենգավիթ"
     },
+    {
+        "id": 5,
+        "image": "https://img.list.am/g/369/103183369.webp",
+        "badge": null,
+        "price": "56,000 ֏",
+        "title": "PlayStation 3",
+        "details": null,
+        "location": "Կենտրոն"
+    },
     
 ]
