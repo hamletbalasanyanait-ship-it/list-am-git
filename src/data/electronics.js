@@ -182,5 +182,14 @@ export const electronicsRegular = [
         "details": "Բորդո, 256 GB",
         "location": "Կենտրոն"
     },
+    {
+        "id": 11,
+        "image": "https://img.list.am/g/369/103183369.webp",
+        "badge": null,
+        "price": "230,000 ֏",
+        "title": "Ֆոտոխցիկ Dante 64/64",
+        "details": null,
+        "location": "Կենտրոն"
+    },
     
 ]
