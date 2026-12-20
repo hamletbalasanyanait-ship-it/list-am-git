@@ -39,7 +39,7 @@ export default function
                         <p className="text-gray-500 text-[20px]">Կցել նկար</p>
                         <div className="flex gap-[10px] ">
                             <img className="w-[100px] rounded-[12px] " src="https://www.list.am/img/?pp=2&token=ckt2L1hGMkxBWU1CWFVacXMwc2pOUT09&h=702ab340fdb523f6f7bb937dca458410" alt="" />
-                            
+                            <input className="p-[12px] rounded-[10px] w-[100px]  bg-white border border-gray-300" type="text" />
                         </div>
                     </div>
                 </div>
