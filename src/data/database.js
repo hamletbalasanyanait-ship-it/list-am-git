@@ -527,6 +527,15 @@ export const regularListings = {
             "details": "3 սեն., 76 քմ, 5/10 հարկ",
             "location": "Կենտրոն"
         },
+        {
+            "id": 44,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": null,
+            "price": "$317,000",
+            "title": "3 սենյականոց բնակարան նորակառույց շենքում Մաշտոց",
+            "details": "3 սեն., 121 քմ, 5/16 հարկ",
+            "location": "Աջափնյակ"
+        },
         
     ]
 }
