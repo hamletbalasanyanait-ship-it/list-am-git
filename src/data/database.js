@@ -293,7 +293,15 @@ export const regularListings = {
             "details": "3 սեն., 84 քմ, 1/5 հարկ",
             "location": "Նոր Նորք"
         },
-        
+        {
+            "id": 18,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": null,
+            "price": "$168,000",
+            "title": "1 սենյականոց բնակարան Տիգրան Մեծի կենտրոնում",
+            "details": "1 սեն., 31 քմ, 3/16 հարկ",
+            "location": "Նոր Նորք"
+        },
         
     ]
 }
