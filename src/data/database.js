@@ -320,6 +320,15 @@ export const regularListings = {
             "details": "3 սեն., 106 քմ, 2/9 հարկ",
             "location": "Մալաթիա-Սեբաստիա"
         },
+        {
+            "id": 21,
+            "image": "https://img.list.am/g/912/103366912.webp",
+            "badge": null,
+            "price": "$263,000",
+            "title": "1 սենյականոց բնակարան Բագրատունյացի կենտրոնում",
+            "details": "1 սեն., 36 քմ, 18/18 հարկ",
+            "location": "Նոր Նորք"
+        },
         
     ]
 }
