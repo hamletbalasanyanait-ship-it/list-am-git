@@ -209,5 +209,14 @@ export const electronicsRegular = [
         "details": "Սև",
         "location": "Էրեբունի"
     },
+    {
+        "id": 14,
+        "image": "https://img.list.am/g/369/103183369.webp",
+        "badge": "Կազմակերպություն",
+        "price": "225,000 ֏",
+        "title": "Canon EOS 250D + 18-55 մմ",
+        "details": "Սև",
+        "location": "Քանաքեռ-Զեյթուն"
+    },
     
 ]
