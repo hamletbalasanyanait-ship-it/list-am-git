@@ -1,6 +1,8 @@
-
+import Header from "../components/ContactUS/Header"
 export default function ContactUs() {
   return (
-    <div>ContactUs</div>
+    <div>
+        <Header />
+    </div>
   )
 }
