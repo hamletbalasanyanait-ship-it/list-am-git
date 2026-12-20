@@ -23,7 +23,10 @@ export default function
                         <img src="https://category-assets.list.am/category-illustrations/183/tile-91bd25e4fed5e887.webp" alt="" className="w-[100px]" />
                         <p className="text-center">Խաղեր և խաղային համակարգեր</p>
                     </div>
-
+                    <div className="flex flex-col gap-[5px] bg-gray-100 justify-center items-center p-[10px] rounded-[12px] w-[240px]">
+                        <img src="https://category-assets.list.am/category-illustrations/183/tile-91bd25e4fed5e887.webp" alt="" className="w-[100px]" />
+                        <p className="text-center">Խաղեր և խաղային համակարգեր</p>
+                    </div>
                 </div>
             </div>
         </div>
