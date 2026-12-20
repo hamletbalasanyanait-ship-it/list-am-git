@@ -29,7 +29,9 @@ export default function
                     </div>
                     <div className="flex justify-between pr-[20px] pl-[20px]  items-center">
                         <p className="text-gray-500 text-[20px]">Կցել նկար</p>
-                        
+                        <div className="w-[400px] h-[170px] flex items-center justify-center p-[20px] rounded-[20px] border border-gray-300 bg-white">
+
+                        </div>
                     </div>
                 </div>
             </div>
