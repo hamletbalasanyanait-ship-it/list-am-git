@@ -41,7 +41,7 @@ export default function Section1() {
                 <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
                     <a href="#" className="group text-center">
                         <div className="flex h-40 items-center justify-center overflow-hidden rounded-xl bg-gray-100 transition group-hover:bg-gray-200">
-                            
+                            <img src="https://category-assets.list.am/category-illustrations/62/tile-def7c3ddb4e8b8ff.webp" alt="Վաճառք" className="h-32 w-auto object-contain" />
                         </div>
                         
                     </a>
