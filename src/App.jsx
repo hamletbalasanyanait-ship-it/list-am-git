@@ -7,7 +7,7 @@ import Register from "./pages/Register";
 import ContactUs from "./pages/ContactUs";
 import RealState from "./pages/RealState";
 import LIstSell from "./pages/LIstSell";
-
+import Electronics from "./pages/Electronics";
 export default function App() {
   return (
     <Routes>
@@ -19,6 +19,7 @@ export default function App() {
       <Route path="/register" element={<Register />} />
       <Route path="/contactus" element={<ContactUs />} />
       <Route path="/realstate" element={<RealState />} />
+      <Route path="/electronics" element={<Electronics />} />
     </Routes>
   );
 }
