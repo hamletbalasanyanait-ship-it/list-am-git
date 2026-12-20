@@ -15,6 +15,7 @@ export default function
                 <p className="text-[32px] font-bold">Օգտակար տեղեկություն</p>
                 <div className="flex flex-col gap-[5px]">
                     <p className="text-blue-500 text-[24px]">Հաճախակի տրվող հարցեր</p>
+                    <p className="text-blue-500 text-[24px]">Ինչո՞ւ են հեռացվում և արգելափակվում հայտարարությունները</p>
                 </div>
         </div>   
     </div >
