@@ -220,5 +220,14 @@ export const electronicsRegular = [
         "details": "Սև",
         "location": "Քանաքեռ-Զեյթուն"
     },
+    {
+        "id": 15,
+        "image": "	https://img.list.am/g/720/70246720.webp",
+        "badge": null,
+        "price": "285,000 ֏",
+        "title": "Dell Inspiron 14 Intel Core i7",
+        "details": "14\" - 14.9\"",
+        "location": "Դավթաշեն"
+    },
    
 ]
