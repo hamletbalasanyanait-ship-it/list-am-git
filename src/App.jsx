@@ -8,6 +8,7 @@ import ContactUs from "./pages/ContactUs";
 import RealState from "./pages/RealState";
 import LIstSell from "./pages/LIstSell";
 import Electronics from "./pages/Electronics";
+import Services from "./pages/Services";
 export default function App() {
   return (
     <Routes>
@@ -20,6 +21,7 @@ export default function App() {
       <Route path="/contactus" element={<ContactUs />} />
       <Route path="/realstate" element={<RealState />} />
       <Route path="/electronics" element={<Electronics />} />
+      <Route path="/services" element={<Services />} />
     </Routes>
   );
 }

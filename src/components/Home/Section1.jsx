@@ -21,10 +21,13 @@ export default function Section1() {
                     </div>
                     </Link>
                    
-                    <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
-                        <p className="text-lg">Տրանսպորտ</p>
-                        <img className="w-[140px] ml-[90px] mt-[35px]" src="https://category-assets.list.am/category-illustrations/16/home_web-c153b29573c0a515.png" alt="" />
+                    <Link to="/services">
+                        <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
+                        <p className="text-lg">Ծառայություներ</p>
+                        <img className="w-[140px]  ml-[90px] mt-[35px]" src="https://www.list.am/img/redesign/home/tiles/new-year/services.webp" alt="" />
                     </div>
+                    
+                    </Link>
                     
                     <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
                         <p className="text-lg">Պահեստամասեր <br /> և  աքսեսուարներ</p>
