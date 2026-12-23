@@ -29,10 +29,13 @@ export default function Section1() {
                     
                     </Link>
                     
-                    <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
-                        <p className="text-lg">Պահեստամասեր <br /> և  աքսեսուարներ</p>
-                        <img className="w-[140px] ml-[90px] " src="https://category-assets.list.am/category-illustrations/22/home_web-a79ca87372cc7797.png" alt="" />
+                    <Link to="/garden">
+                        <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
+                        <p className="text-lg">Տուն <br /> և  այգի</p>
+                        <img className="w-[140px] ml-[90px] " src="https://www.list.am/img/redesign/home/tiles/new-year/home-and-garden.webp" alt="" />
                     </div>
+                    </Link>
+
                     <Link to="/electronics">
                     <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
                         <p className="text-lg">Էլեկտրոնիկա</p>
