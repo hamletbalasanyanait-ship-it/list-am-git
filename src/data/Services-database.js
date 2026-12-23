@@ -157,5 +157,14 @@ export const electronicsRegular = [
         "details": "Նարնջագույն, 256 GB",
         "location": "Կենտրոն"
     },
-    
+    {
+        "id": 8,
+        "image": "	https://img.list.am/g/720/70246720.webp",
+        "badge": "Կազմակերպություն",
+        "price": "290,000 ֏",
+        "title": "Samsung Galaxy S25 Ultra, 512 GB, սև",
+        "details": "Սև, 512 GB",
+        "location": "Կենտրոն"
+    },
+   
 ]
