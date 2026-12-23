@@ -1,10 +1,12 @@
 import Header from "../components/Home/Header"
 import Section1 from "../components/Services/Section1"
+import Section2 from "../components/Services/Section2"
 export default function Services() {
   return (
     <div>
         <Header />
         <Section1 />
+        <Section2 />
     </div>
   )
 }
