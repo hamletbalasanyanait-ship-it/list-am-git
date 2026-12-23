@@ -26,7 +26,10 @@ export default function Section1() {
                         <img src="https://category-assets.list.am/category-illustrations/111/tile-a2b7dd0fcc716686.webp" alt="" className="w-[100px]" />
                         <p className="text-center">TV և վիդեո</p>
                     </div>
-                    
+                    <div className="flex flex-col gap-[5px] bg-gray-100 justify-center items-center p-[10px] rounded-[12px] w-[240px]  h-[173px]">
+                        <img src="https://category-assets.list.am/category-illustrations/168/tile-6a9c1673950920c8.webp" alt="" className="w-[100px]" />
+                        <p className="text-center">Ֆոտո և վիդեոտեխնիկա</p>
+                    </div>
                 </div>
             </div>
         </div>  
