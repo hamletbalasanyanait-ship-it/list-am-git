@@ -19,6 +19,16 @@ export const electronicsTop = [
         "details": "Կապույտ, 512 GB",
         "location": "Կենտրոն"
     },
+    {
+        "id": 3,
+        "image": "	https://img.list.am/g/720/70246720.webp",
+        "badge": "Կազմակերպություն",
+        "promo": "Թեժ առաջարկ",
+        "price": "1,629,000 ֏",
+        "title": "Apple Vision Pro - 512GB (MQL93LL/A)",
+        "details": null,
+        "location": "Կենտրոն"
+    },
 
 ]
 
