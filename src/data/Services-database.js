@@ -112,5 +112,14 @@ export const electronicsRegular = [
         "details": null,
         "location": "Կենտրոն"
     },
+    {
+        "id": 3,
+        "image": "	https://img.list.am/g/720/70246720.webp",
+        "badge": null,
+        "price": "15,000 ֏",
+        "title": "Xiaomi Redmi Note 8, 64 GB, կապույտ",
+        "details": "Կապույտ, 64 GB",
+        "location": "Գյումրի"
+    },
     
 ]
