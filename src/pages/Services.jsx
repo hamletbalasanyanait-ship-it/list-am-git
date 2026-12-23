@@ -8,6 +8,7 @@ export default function Services() {
         <Header />
         <Section1 />
         <Section2 />
+        <Footer />
     </div>
   )
 }
