@@ -103,5 +103,14 @@ export const electronicsRegular = [
         "details": null,
         "location": "Կենտրոն"
     },
+    {
+        "id": 2,
+        "image": "	https://img.list.am/g/720/70246720.webp",
+        "badge": null,
+        "price": "69,500 ֏",
+        "title": "Lowepro 450 AW. Ամանորյա գեղչ (new original) լիովին նոր է",
+        "details": null,
+        "location": "Կենտրոն"
+    },
     
 ]
