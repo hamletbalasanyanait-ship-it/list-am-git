@@ -265,5 +265,14 @@ export const electronicsRegular = [
         "details": "Սև",
         "location": "Կենտրոն"
     },
+    {
+        "id": 20,
+        "image": "	https://img.list.am/g/720/70246720.webp",
+        "badge": null,
+        "price": "45,000 ֏",
+        "title": "JBL Charge 5 բարձրախոս",
+        "details": "Սև",
+        "location": "Քանաքեռ-Զեյթուն"
+    },
    
 ]
