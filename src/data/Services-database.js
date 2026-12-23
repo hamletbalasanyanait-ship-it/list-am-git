@@ -166,5 +166,14 @@ export const electronicsRegular = [
         "details": "Սև, 512 GB",
         "location": "Կենտրոն"
     },
+    {
+        "id": 9,
+        "image": "	https://img.list.am/g/720/70246720.webp",
+        "badge": null,
+        "price": "14,500 ֏",
+        "title": "WiFi6E AX5400 USB 3.0 անլար ադապտեր",
+        "details": null,
+        "location": "Կենտրոն"
+    },
    
 ]
