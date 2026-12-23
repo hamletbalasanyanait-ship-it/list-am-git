@@ -193,5 +193,14 @@ export const electronicsRegular = [
         "details": null,
         "location": "Կենտրոն"
     },
+    {
+        "id": 12,
+        "image": "	https://img.list.am/g/720/70246720.webp",
+        "badge": null,
+        "price": "300,000 ֏",
+        "title": "Rcf ayra pro 8 studio monitor",
+        "details": null,
+        "location": "Կենտրոն"
+    },
    
 ]
