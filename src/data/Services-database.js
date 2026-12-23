@@ -229,5 +229,14 @@ export const electronicsRegular = [
         "details": "14\" - 14.9\"",
         "location": "Դավթաշեն"
     },
+    {
+        "id": 16,
+        "image": "	https://img.list.am/g/720/70246720.webp",
+        "badge": "Կազմակերպություն",
+        "price": "420,000 ֏",
+        "title": "DJI Mini 3 Pro Fly More",
+        "details": "Մոխրագույն",
+        "location": "Քանաքեռ-Զեյթուն"
+    },
    
 ]
