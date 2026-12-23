@@ -39,6 +39,16 @@ export const electronicsTop = [
         "details": null,
         "location": "Շենգավիթ"
     },
+    {
+        "id": 5,
+        "image": "	https://img.list.am/g/720/70246720.webp",
+        "badge": "Բացառիկ",
+        "promo": null,
+        "price": "980,000 ֏",
+        "title": "Արտաքին գովազդի համար մեծ մոնիտոր (2 մետր - 1 մետր)",
+        "details": "> 80\"",
+        "location": "Կենտրոն"
+    },
 
 ]
 
