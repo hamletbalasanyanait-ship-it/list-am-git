@@ -29,6 +29,16 @@ export const electronicsTop = [
         "details": null,
         "location": "Կենտրոն"
     },
+    {
+        "id": 4,
+        "image": "	https://img.list.am/g/720/70246720.webp",
+        "badge": null,
+        "promo": null,
+        "price": "69,000 ֏",
+        "title": "ASUS ROG Strix GTX 1080 Ti 11GB GDDR5X 352-bit Gaming",
+        "details": null,
+        "location": "Շենգավիթ"
+    },
 
 ]
 
