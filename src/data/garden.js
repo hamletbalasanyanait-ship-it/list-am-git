@@ -91,3 +91,15 @@ export const electronicsTop = [
     }
 ]
 
+export const electronicsRegular = [
+    {
+        "id": 1,
+        "image": "https://img.list.am/g/642/105231642.webp",
+        "badge": "Զեղչ",
+        "price": "39,900 ֏",
+        "title": "Godox A2 (Ամանորյա գեղչեր) Մագնիսական ֆլեշ iPhone-ի",
+        "details": null,
+        "location": "Կենտրոն"
+    },
+
+]
