@@ -9,5 +9,15 @@ export const electronicsTop = [
         "details": null,
         "location": "Շենգավիթ"
     },
-    
+    {
+        "id": 2,
+        "image": "https://img.list.am/g/642/105231642.webp",
+        "badge": "Կազմակերպություն",
+        "promo": null,
+        "price": "965,000 ֏",
+        "title": "Apple iPhone Duo, 512 GB, կապույտ",
+        "details": "Կապույտ, 512 GB",
+        "location": "Կենտրոն"
+    },
+
 ]
