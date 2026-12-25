@@ -49,5 +49,15 @@ export const electronicsTop = [
         "details": "> 80\"",
         "location": "Կենտրոն"
     },
+    {
+        "id": 6,
+        "image": "https://img.list.am/g/642/105231642.webp",
+        "badge": null,
+        "promo": null,
+        "price": "5,000 ֏",
+        "title": "Հեռակառավարման վահանակ, պուլտ",
+        "details": null,
+        "location": "Ջրվեժ"
+    },
 
 ]
