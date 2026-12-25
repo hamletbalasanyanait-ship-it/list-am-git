@@ -24,7 +24,7 @@ export default function Section1() {
                     <Link to="/services">
                         <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
                         <p className="text-lg">Ծառայություներ</p>
-                        <img className="w-[140px]  ml-[90px] mt-[35px]" src="https://www.list.am/img/redesign/home/tiles/new-year/services.webp" alt="" />
+                        <img className="w-[140px]  ml-[90px] mt-[60px]" src="https://www.list.am/img/redesign/home/tiles/new-year/services.webp" alt="" />
                     </div>
                     
                     </Link>
@@ -32,20 +32,22 @@ export default function Section1() {
                     <Link to="/garden">
                         <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
                         <p className="text-lg">Տուն <br /> և  այգի</p>
-                        <img className="w-[140px] ml-[90px] " src="https://www.list.am/img/redesign/home/tiles/new-year/home-and-garden.webp" alt="" />
+                        <img className="w-[140px] ml-[90px] mt-[35px]" src="https://www.list.am/img/redesign/home/tiles/new-year/home-and-garden.webp" alt="" />
                     </div>
                     </Link>
 
                     <Link to="/electronics">
                     <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
                         <p className="text-lg">Էլեկտրոնիկա</p>
-                        <img className="w-[140px] ml-[90px] mt-[35px]" src="https://www.list.am/img/redesign/home/tiles/electronics-a.webp" alt="" />
+                        <img className="w-[140px] ml-[90px] mt-[60px]" src="https://www.list.am/img/redesign/home/tiles/electronics-a.webp" alt="" />
                     </div> 
                     </Link>
+                    <Link to="/construction">
                     <div className="120px bg-gray-100 w-[250px]  p-[10px] flex rounded-[15px] flex-col h-[215px] cursor-pointer"  >
-                        <p className="text-lg">Աշխատանք</p>
-                        <img className="w-[140px] ml-[90px] mt-[35px]" src="https://category-assets.list.am/category-illustrations/29/home_web-cf1e188a74784805.png" alt="" />
+                        <p className="text-lg">Վերանորոգում և շինարարություն</p>
+                        <img className="w-[140px] ml-[90px] mt-[35px]" src="https://www.list.am/img/redesign/home/tiles/renovation-and-construction.webp" alt="" />
                     </div>
+                    </Link>
 
                 </div>
             </div>

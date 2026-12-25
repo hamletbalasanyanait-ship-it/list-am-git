@@ -10,6 +10,7 @@ import LIstSell from "./pages/LIstSell";
 import Electronics from "./pages/Electronics";
 import Services from "./pages/Services";
 import Garden from "./pages/Garden";
+import Construction from "./pages/Construction";
 export default function App() {
   return (
     <Routes>
@@ -24,6 +25,7 @@ export default function App() {
       <Route path="/electronics" element={<Electronics />} />
       <Route path="/services" element={<Services />} />
       <Route path="/garden" element={<Garden/>} />
+      <Route path="/construction" element={<Construction/>} />
     </Routes>
   );
 }
