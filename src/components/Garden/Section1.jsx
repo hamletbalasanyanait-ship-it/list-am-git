@@ -11,6 +11,10 @@ export default function
                         <img src="https://category-assets.list.am/category-illustrations/134/tile-9a01c5c79e002ab9.webp" alt="" className="w-[100px]" />
                         <p className="text-center">Կահույք</p>
                     </div>
+                    <div className="flex flex-col gap-[5px] bg-gray-100 justify-center items-center p-[10px] rounded-[12px] w-[240px]">
+                        <img src="https://category-assets.list.am/category-illustrations/41/tile-e3666484b8c20007.webp" alt="" className="w-[100px]" />
+                        <p className="text-center">Ինտերիերի իրեր</p>
+                    </div>
                     
                 </div>
             </div>
