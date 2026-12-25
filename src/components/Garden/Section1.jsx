@@ -4,8 +4,8 @@ export default function
     return (
         <div>
             <div className="flex flex-col gap-[10px] items-center">
-                <p className="text-gray-400"> <span className="hover:text-blue-500">Գլխավոր</span> - <span className="hover:text-blue-500">Էլեկտրոնիկա</span></p>
-                <p className="font-bold text-[48px]">Էլեկտրոնիկա</p>
+                <p className="text-gray-400"> <span className="hover:text-blue-500">Գլխավոր</span> - <span className="hover:text-blue-500">Տուն և այգի</span></p>
+                <p className="font-bold text-[48px]">Տուն և այգի</p>
                 
             </div>
         </div>
