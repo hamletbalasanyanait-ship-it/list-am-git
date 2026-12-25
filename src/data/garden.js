@@ -173,5 +173,14 @@ export const electronicsRegular = [
         "details": null,
         "location": "Կենտրոն"
     },
+    {
+        "id": 10,
+        "image": "https://img.list.am/g/642/105231642.webp",
+        "badge": "Կազմակերպություն",
+        "price": "579,000 ֏",
+        "title": "Apple iPhone 18 Pro Max, 256 GB, բորդո",
+        "details": "Բորդո, 256 GB",
+        "location": "Կենտրոն"
+    },
 
 ]
