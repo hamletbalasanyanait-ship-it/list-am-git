@@ -12,7 +12,10 @@ export default function
                         <img src="https://category-assets.list.am/category-illustrations/1243/tile-93180c3ff42491d0.webp" alt="" className="w-[100px]" />
                         <p className="text-center">Գործիքներ</p>
                     </div>
-                    
+                    <div className="flex flex-col gap-[5px] bg-gray-100 justify-center items-center p-[10px] rounded-[12px] w-[240px] h-[173px]">
+                        <img src="https://category-assets.list.am/category-illustrations/295/tile-a3a544bb82686e9a.webp" alt="" className="w-[100px]" />
+                        <p className="text-center">Սանտեխնիկա</p>
+                    </div>
                 </div>
             </div>
         </div>
