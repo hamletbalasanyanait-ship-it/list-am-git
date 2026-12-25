@@ -40,7 +40,7 @@ export default function Section2() {
                     <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Գործիքներ</p>
                     <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Սանտեխնիկա</p>
                     <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Դռներ և պատուհաններ</p>
-                    <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Անվտանգություն և խելացի տուն</p>
+                    <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Հարդարման նյութեր</p>
                     <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">TV և վիդեո</p>
 
                 </div>
