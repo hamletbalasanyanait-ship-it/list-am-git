@@ -1,7 +1,7 @@
 export const electronicsTop = [
     {
         "id": 1,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "promo": null,
         "price": "55,000 ֏",
@@ -11,7 +11,7 @@ export const electronicsTop = [
     },
     {
         "id": 2,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "promo": null,
         "price": "965,000 ֏",
@@ -21,7 +21,7 @@ export const electronicsTop = [
     },
     {
         "id": 3,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "promo": "Թեժ առաջարկ",
         "price": "1,629,000 ֏",
@@ -31,7 +31,7 @@ export const electronicsTop = [
     },
     {
         "id": 4,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "promo": null,
         "price": "69,000 ֏",
@@ -41,7 +41,7 @@ export const electronicsTop = [
     },
     {
         "id": 5,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Բացառիկ",
         "promo": null,
         "price": "980,000 ֏",
@@ -51,7 +51,7 @@ export const electronicsTop = [
     },
     {
         "id": 6,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "promo": null,
         "price": "5,000 ֏",
@@ -61,7 +61,7 @@ export const electronicsTop = [
     },
     {
         "id": 7,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "promo": null,
         "price": "332,000 ֏",
@@ -71,7 +71,7 @@ export const electronicsTop = [
     },
     {
         "id": 8,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "promo": null,
         "price": "529,900 ֏",
@@ -81,7 +81,7 @@ export const electronicsTop = [
     },
     {
         "id": 9,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "promo": null,
         "price": "35,000 ֏",
@@ -94,7 +94,7 @@ export const electronicsTop = [
 export const electronicsRegular = [
     {
         "id": 1,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Զեղչ",
         "price": "39,900 ֏",
         "title": "Godox A2 (Ամանորյա գեղչեր) Մագնիսական ֆլեշ iPhone-ի",
@@ -103,7 +103,7 @@ export const electronicsRegular = [
     },
     {
         "id": 2,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "price": "69,500 ֏",
         "title": "Lowepro 450 AW. Ամանորյա գեղչ (new original) լիովին նոր է",
@@ -112,7 +112,7 @@ export const electronicsRegular = [
     },
     {
         "id": 3,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "price": "15,000 ֏",
         "title": "Xiaomi Redmi Note 8, 64 GB, կապույտ",
@@ -121,7 +121,7 @@ export const electronicsRegular = [
     },
     {
         "id": 4,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "price": "30,000 ֏",
         "title": "Հեռուստացույց գերազանց վիճակում",
@@ -130,7 +130,7 @@ export const electronicsRegular = [
     },
     {
         "id": 5,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "price": "56,000 ֏",
         "title": "PlayStation 3",
@@ -139,7 +139,7 @@ export const electronicsRegular = [
     },
     {
         "id": 6,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "price": "290,000 ֏",
         "title": "Apple iPhone 16 Pro Max, 256 GB, ալմաստային",
@@ -148,7 +148,7 @@ export const electronicsRegular = [
     },
     {
         "id": 7,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "price": "474,000 ֏",
         "title": "Apple iPhone 17 Pro Max, 256 GB, նարնջագույն",
@@ -157,7 +157,7 @@ export const electronicsRegular = [
     },
     {
         "id": 8,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "price": "290,000 ֏",
         "title": "Samsung Galaxy S25 Ultra, 512 GB, սև",
@@ -166,7 +166,7 @@ export const electronicsRegular = [
     },
     {
         "id": 9,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "price": "14,500 ֏",
         "title": "WiFi6E AX5400 USB 3.0 անլար ադապտեր",
@@ -175,7 +175,7 @@ export const electronicsRegular = [
     },
     {
         "id": 10,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "price": "579,000 ֏",
         "title": "Apple iPhone 18 Pro Max, 256 GB, բորդո",
@@ -184,7 +184,7 @@ export const electronicsRegular = [
     },
     {
         "id": 11,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "price": "230,000 ֏",
         "title": "Ֆոտոխցիկ Dante 64/64",
@@ -193,7 +193,7 @@ export const electronicsRegular = [
     },
     {
         "id": 12,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "price": "300,000 ֏",
         "title": "Rcf ayra pro 8 studio monitor",
@@ -202,7 +202,7 @@ export const electronicsRegular = [
     },
     {
         "id": 13,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "price": "225,000 ֏",
         "title": "Canon EOS 250D + 18-55 մմ",
@@ -211,7 +211,7 @@ export const electronicsRegular = [
     },
     {
         "id": 14,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "price": "225,000 ֏",
         "title": "Canon EOS 250D + 18-55 մմ",
@@ -220,7 +220,7 @@ export const electronicsRegular = [
     },
     {
         "id": 15,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "price": "285,000 ֏",
         "title": "Dell Inspiron 14 Intel Core i7",
@@ -229,7 +229,7 @@ export const electronicsRegular = [
     },
     {
         "id": 16,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "price": "420,000 ֏",
         "title": "DJI Mini 3 Pro Fly More",
@@ -238,7 +238,7 @@ export const electronicsRegular = [
     },
     {
         "id": 17,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "price": "245,000 ֏",
         "title": "HP Pavilion 15 Ryzen 5 16GB RAM",
@@ -247,7 +247,7 @@ export const electronicsRegular = [
     },
     {
         "id": 18,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "price": "160,000 ֏",
         "title": "Nintendo Switch OLED",
@@ -256,7 +256,7 @@ export const electronicsRegular = [
     },
     {
         "id": 19,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "price": "18,000 ֏",
         "title": "Xiaomi Mi Band 8",
@@ -265,7 +265,7 @@ export const electronicsRegular = [
     },
     {
         "id": 20,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": null,
         "price": "45,000 ֏",
         "title": "JBL Charge 5 բարձրախոս",
@@ -274,12 +274,92 @@ export const electronicsRegular = [
     },
     {
         "id": 21,
-        "image": "https://img.list.am/g/642/105231642.webp",
+        "image": "https://img.list.am/g/363/105242363.webp",
         "badge": "Կազմակերպություն",
         "price": "245,000 ֏",
         "title": "HP Pavilion 15 Ryzen 5 16GB RAM",
         "details": "15\" - 16.9\"",
         "location": "Կենտրոն"
     },
-
+    {
+        "id": 22,
+        "image": "https://img.list.am/g/363/105242363.webp",
+        "badge": null,
+        "price": "150,000 ֏",
+        "title": "GoPro Hero 11 Black",
+        "details": "Սև",
+        "location": "Կենտրոն"
+    },
+    {
+        "id": 23,
+        "image": "https://img.list.am/g/363/105242363.webp",
+        "badge": null,
+        "price": "215,000 ֏",
+        "title": "Apple iPhone 14, 128 GB",
+        "details": "Կապույտ, 128 GB",
+        "location": "Աջափնյակ"
+    },
+    {
+        "id": 24,
+        "image": "https://img.list.am/g/363/105242363.webp",
+        "badge": null,
+        "price": "320,000 ֏",
+        "title": "Apple iPhone 15 Pro, 128 GB",
+        "details": "Սև, 128 GB",
+        "location": "Գյումրի"
+    },
+    {
+        "id": 25,
+        "image": "https://img.list.am/g/363/105242363.webp",
+        "badge": "Կազմակերպություն",
+        "price": "225,000 ֏",
+        "title": "Canon EOS 250D + 18-55 մմ",
+        "details": "Սև",
+        "location": "Աջափնյակ"
+    },
+    {
+        "id": 26,
+        "image": "https://img.list.am/g/363/105242363.webp",
+        "badge": null,
+        "price": "150,000 ֏",
+        "title": "GoPro Hero 11 Black",
+        "details": "Սև",
+        "location": "Նոր Նորք"
+    },
+    {
+        "id": 27,
+        "image": "https://img.list.am/g/363/105242363.webp",
+        "badge": null,
+        "price": "420,000 ֏",
+        "title": "DJI Mini 3 Pro Fly More",
+        "details": "Մոխրագույն",
+        "location": "Շենգավիթ"
+    },
+    {
+        "id": 28,
+        "image": "https://img.list.am/g/363/105242363.webp",
+        "badge": "Կազմակերպություն",
+        "price": "225,000 ֏",
+        "title": "Canon EOS 250D + 18-55 մմ",
+        "details": "Սև",
+        "location": "Նոր Նորք"
+    },
+    {
+        "id": 29,
+        "image": "https://img.list.am/g/363/105242363.webp",
+        "badge": "Կազմակերպություն",
+        "price": "75,000 ֏",
+        "title": "AirPods Pro 2",
+        "details": "Սպիտակ",
+        "location": "Շենգավիթ"
+    },
+    {
+        "id": 30,
+        "image": "https://img.list.am/g/363/105242363.webp",
+        "badge": null,
+        "price": "320,000 ֏",
+        "title": "Sony PlayStation 5 Slim",
+        "details": "Սև/սպիտակ",
+        "location": "Աջափնյակ"
+    }
 ]
