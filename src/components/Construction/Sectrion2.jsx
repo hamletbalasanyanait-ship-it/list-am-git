@@ -1,5 +1,5 @@
 
-import { electronicsTop, electronicsRegular } from '../../data/electronics'
+import { electronicsTop, electronicsRegular } from '../../data/construction'
 
 function ListingCard({ item, highlighted }) {
     return (
