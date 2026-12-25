@@ -44,6 +44,7 @@ export default function Section2() {
                     <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Ամանորյա ապրանքներ</p>
                     <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Կենցաղային ապրանքներ</p>
                     <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Ամեն ինչ այգու համար</p>
+                    <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Բույսեր</p>
 
                 </div>
 
