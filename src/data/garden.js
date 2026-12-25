@@ -119,5 +119,14 @@ export const electronicsRegular = [
         "details": "Կապույտ, 64 GB",
         "location": "Գյումրի"
     },
+    {
+        "id": 4,
+        "image": "https://img.list.am/g/642/105231642.webp",
+        "badge": null,
+        "price": "30,000 ֏",
+        "title": "Հեռուստացույց գերազանց վիճակում",
+        "details": "60\" - 69\"",
+        "location": "Շենգավիթ"
+    },
 
 ]
