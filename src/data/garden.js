@@ -69,5 +69,15 @@ export const electronicsTop = [
         "details": "Սև, 256 GB",
         "location": "Կենտրոն"
     },
+    {
+        "id": 8,
+        "image": "https://img.list.am/g/642/105231642.webp",
+        "badge": "Կազմակերպություն",
+        "promo": null,
+        "price": "529,900 ֏",
+        "title": "Apple iPhone 18 Pro Max, 256 GB, արծաթագույն",
+        "details": "Արծաթագույն, 256 GB",
+        "location": "Կենտրոն"
+    },
 
 ]
