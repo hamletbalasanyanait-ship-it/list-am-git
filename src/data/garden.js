@@ -137,5 +137,14 @@ export const electronicsRegular = [
         "details": null,
         "location": "Կենտրոն"
     },
+    {
+        "id": 6,
+        "image": "https://img.list.am/g/642/105231642.webp",
+        "badge": "Կազմակերպություն",
+        "price": "290,000 ֏",
+        "title": "Apple iPhone 16 Pro Max, 256 GB, ալմաստային",
+        "details": "Ալմաստային, 256 GB",
+        "location": "Կենտրոն"
+    },
 
 ]
