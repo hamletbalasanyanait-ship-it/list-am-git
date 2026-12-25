@@ -32,3 +32,13 @@ function ListingCard({ item, highlighted }) {
     )
 }
 
+export default function Section2() {
+    return (
+        <div className="mx-auto mt-6 flex max-w-[1283px] gap-8 mt-[100px]">
+            <div className="w-[280px] shrink-0">
+                <p className="mb-3 text-base font-bold text-gray-900">Էլեկտրոնիկա</p>
+                
+            </div>
+        </div>
+    )
+}
