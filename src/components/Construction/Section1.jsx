@@ -24,7 +24,10 @@ export default function
                         <img src="https://category-assets.list.am/category-illustrations/1244/tile-f60f8cb9131a08a9.webp" alt="" className="w-[100px]" />
                         <p className="text-center">Հարդարման նյութեր</p>
                     </div>
-                    
+                    <div className="flex flex-col gap-[5px] bg-gray-100 justify-center items-center p-[10px] rounded-[12px] w-[240px] h-[173px]">
+                        <img src="https://category-assets.list.am/category-illustrations/1245/tile-06cdb4f251d04540.webp" alt="" className="w-[100px]" />
+                        <p className="text-center">Շինանյութեր</p>
+                    </div>
                 </div>
             </div>
         </div>
