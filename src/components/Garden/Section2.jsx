@@ -1,0 +1,34 @@
+
+
+import { electronicsTop, electronicsRegular } from '../../data/electronics'
+
+function ListingCard({ item, highlighted }) {
+    return (
+        <div className={`rounded-2xl p-2 transition hover:shadow-md ${highlighted ? 'bg-amber-50' : 'bg-white'}`}>
+            <div className="relative aspect-square overflow-hidden rounded-xl bg-gray-100">
+                <img src={item.image} alt={item.title} className="h-full w-full object-cover" />
+
+                <div className="absolute bottom-2 left-2 flex flex-col items-start gap-1">
+                    {item.badge && (
+                        <span className="rounded-md bg-black/60 px-2 py-1 text-xs font-medium text-white">
+                            {item.badge}
+                        </span>
+                    )}
+                    {item.promo && (
+                        <span className="rounded-md bg-yellow-400 px-2 py-1 text-xs font-medium text-gray-900">
+                            🔥 {item.promo}
+                        </span>
+                    )}
+                </div>
+            </div>
+
+            <div className="px-1 pb-1 pt-3">
+                <p className="text-lg font-bold text-gray-900">{item.price}</p>
+                <p className="mt-1 line-clamp-2 text-sm text-gray-800">{item.title}</p>
+                {item.details && <p className="mt-1 text-xs text-gray-500">{item.details}</p>}
+                <p className="text-xs text-gray-500">{item.location}</p>
+            </div>
+        </div>
+    )
+}
+
