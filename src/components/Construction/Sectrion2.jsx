@@ -38,7 +38,7 @@ export default function Section2() {
                 <p className="mb-3 text-base font-bold text-gray-900">Վերանորոգում և շինարարություն</p>
                 <div className="space-y-3 pl-3">
                     <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Հեռախոսներ և պլանշետներ</p>
-                    <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Համակարգիչներ և նոթբուքեր</p>
+                    <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Սանտեխնիկա</p>
                     <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Խաղեր և խաղային համակարգեր</p>
                     <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">Անվտանգություն և խելացի տուն</p>
                     <p className="cursor-pointer text-base text-gray-800 hover:text-blue-600">TV և վիդեո</p>
