@@ -254,5 +254,14 @@ export const electronicsRegular = [
         "details": "Սպիտակ",
         "location": "Շենգավիթ"
     },
+    {
+        "id": 19,
+        "image": "https://img.list.am/g/642/105231642.webp",
+        "badge": "Կազմակերպություն",
+        "price": "18,000 ֏",
+        "title": "Xiaomi Mi Band 8",
+        "details": "Սև",
+        "location": "Կենտրոն"
+    },
 
 ]
