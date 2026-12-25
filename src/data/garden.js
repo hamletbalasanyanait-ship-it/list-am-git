@@ -236,5 +236,14 @@ export const electronicsRegular = [
         "details": "Մոխրագույն",
         "location": "Քանաքեռ-Զեյթուն"
     },
+    {
+        "id": 17,
+        "image": "https://img.list.am/g/642/105231642.webp",
+        "badge": null,
+        "price": "245,000 ֏",
+        "title": "HP Pavilion 15 Ryzen 5 16GB RAM",
+        "details": "15\" - 16.9\"",
+        "location": "Էրեբունի"
+    },
 
 ]
