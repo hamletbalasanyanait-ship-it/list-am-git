@@ -245,5 +245,14 @@ export const electronicsRegular = [
         "details": "15\" - 16.9\"",
         "location": "Էրեբունի"
     },
+    {
+        "id": 18,
+        "image": "https://img.list.am/g/642/105231642.webp",
+        "badge": null,
+        "price": "160,000 ֏",
+        "title": "Nintendo Switch OLED",
+        "details": "Սպիտակ",
+        "location": "Շենգավիթ"
+    },
 
 ]
